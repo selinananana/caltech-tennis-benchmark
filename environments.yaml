@@ -1,0 +1,144 @@
+# Machine environment configs for the caltech-tennis-benchmark.
+#
+# To switch machines, change 'active' below and run:
+#   python switch_env.py
+#
+# Or switch in one command:
+#   python switch_env.py gpu | hpc | local
+#
+# This regenerates: gvhmr/config.env, tram/config.env, genmo/config.env,
+#                   prompthmr/config.env, wham/config.env
+#
+# After a fresh clone, fill in FILL_IN placeholders for your machine and run:
+#   python switch_env.py <env_name>
+
+active: gpu
+
+environments:
+
+  # ============================================================
+  # GPU server
+  # ============================================================
+  gpu:
+    repo_root: FILL_IN          # e.g. /home/<user>/caltech-tennis-benchmark
+    conda_sh: FILL_IN           # e.g. /home/<user>/miniconda3/etc/profile.d/conda.sh
+    data_root: FILL_IN          # path to full_dataset/ containing session folders
+    video_storage: FILL_IN      # same as data_root, or separate video storage location
+    calib_root: FILL_IN         # path to calibration_results/ output directory
+    timestamp_root: FILL_IN     # path to directory containing per-session timestamp .npy files
+    ffmpeg_module: ""           # ffmpeg module to load (leave "" if ffmpeg is in PATH)
+    two_cam_analysis: FILL_IN   # scratch dir for two-camera analysis frames
+    robo_data: FILL_IN          # path to robodataset/ (only needed for robo pipeline)
+
+    dataset_summary:
+      source_dir: FILL_IN       # same as data_root
+      results_dir: FILL_IN      # root dir for all model eval outputs
+      fusion_dir: FILL_IN       # e.g. <results_dir>/model_calibs/genmo_calib
+
+    gvhmr:
+      root: FILL_IN             # path to GVHMR repo clone
+      results: FILL_IN          # e.g. <results_dir>/gvhmr_results
+      calib_output: FILL_IN     # e.g. <results_dir>/model_calibs/gvhmr_calib
+    tram:
+      root: FILL_IN             # path to TRAM repo clone
+      results: FILL_IN          # e.g. <results_dir>/tram_results
+    genmo:
+      root: FILL_IN             # path to GENMO repo clone
+      results: FILL_IN          # e.g. <results_dir>/genmo_results
+      calib_output: FILL_IN     # e.g. <results_dir>/model_calibs/genmo_calib
+      hmr2_ckpt: FILL_IN        # path to HMR2 checkpoint dir (used by GENMO)
+    prompthmr:
+      results: FILL_IN          # e.g. <results_dir>/prompthmr_results
+      calib_output: FILL_IN     # e.g. <results_dir>/model_calibs/prompthmr_calib
+      conda_env: phmr_pt2.6
+      data_root: FILL_IN        # dir containing body_models/smplx and body_models/smplx2smpl_joints.npy
+      pretrain_root: FILL_IN    # PromptHMR data/ dir containing pretrain/ checkpoint subdir
+    wham:
+      root: FILL_IN             # path to WHAM repo clone (contains demo.py)
+      results: FILL_IN          # e.g. <results_dir>/wham_results
+      calib_output: FILL_IN     # e.g. <results_dir>/model_calibs/wham_calib
+      smpl_dir: FILL_IN         # path to SMPL body models dir
+      conda_env: FILL_IN
+
+  # ============================================================
+  # HPC cluster (SLURM)
+  # ============================================================
+  hpc:
+    repo_root: FILL_IN
+    conda_sh: FILL_IN
+    data_root: FILL_IN
+    video_storage: FILL_IN
+    calib_root: FILL_IN
+    timestamp_root: FILL_IN
+    ffmpeg_module: FILL_IN      # e.g. ffmpeg/6.0-gcc-13.2.0
+    two_cam_analysis: FILL_IN
+
+    dataset_summary:
+      source_dir: FILL_IN
+      results_dir: FILL_IN
+      fusion_dir: FILL_IN
+
+    gvhmr:
+      root: FILL_IN
+      results: FILL_IN
+      calib_output: FILL_IN
+    tram:
+      root: FILL_IN
+      results: FILL_IN
+    genmo:
+      root: FILL_IN
+      results: FILL_IN
+      calib_output: FILL_IN
+      hmr2_ckpt: FILL_IN
+    prompthmr:
+      results: FILL_IN
+      calib_output: FILL_IN
+      conda_env: phmr_pt2.6
+      data_root: FILL_IN
+    wham:
+      root: FILL_IN
+      results: FILL_IN
+      calib_output: FILL_IN
+      smpl_dir: FILL_IN
+      conda_env: FILL_IN
+
+  # ============================================================
+  # Local machine (Mac / Linux laptop)
+  # ============================================================
+  local:
+    repo_root: FILL_IN
+    conda_sh: FILL_IN           # e.g. /Users/<user>/miniconda3/etc/profile.d/conda.sh
+    data_root: FILL_IN
+    video_storage: FILL_IN
+    calib_root: FILL_IN
+    timestamp_root: ""
+    ffmpeg_module: ""           # ffmpeg expected in PATH (e.g. via brew on Mac)
+    two_cam_analysis: FILL_IN
+
+    dataset_summary:
+      source_dir: FILL_IN
+      results_dir: FILL_IN
+      fusion_dir: FILL_IN
+
+    gvhmr:
+      root: FILL_IN
+      results: FILL_IN
+    tram:
+      root: FILL_IN
+      results: FILL_IN
+    genmo:
+      root: FILL_IN
+      results: FILL_IN
+      calib_output: FILL_IN
+      hmr2_ckpt: FILL_IN
+    prompthmr:
+      results: FILL_IN
+      calib_output: FILL_IN
+      conda_env: phmr_pt2.6
+      data_root: FILL_IN
+    wham:
+      root: FILL_IN
+      results: FILL_IN
+      calib_output: FILL_IN
+      smpl_dir: FILL_IN
+      conda_env: FILL_IN

@@ -1,0 +1,354 @@
+Logging to: /Users/ilonademler/Documents/research/human_motion/caltech-tennis-benchmark/tram/logs/fusion_20260406_113359.log
+Found 2 folder/video combinations to process
+Force mode: overwriting existing world4d_fused.pkl
+==========================================
+
+Processing [1/2]: 01_23_2026_17_00_court2 / 01_23_2026_16_59_47_000_2_E_01_18_20_30_998
+python: can't open file '/Users/ilonademler/Documents/research/human_motion/caltech-tennis-benchmark/tram/../camera_pose_recovery/calibration_results/recover_camera_pose.py': [Errno 2] No such file or directory
+[FAILED - calibration error: Camera pose recovery failed with return code 2] 01_23_2026_17_00_court2/01_23_2026_16_59_47_000_2_E_01_18_20_30_998
+Processing 219 result files
+Loading: results_0_499.pkl
+Loading: results_250_749.pkl
+Loading: results_500_999.pkl
+Loading: results_750_1249.pkl
+Loading: results_1000_1499.pkl
+Loading: results_1250_1749.pkl
+Loading: results_1500_1999.pkl
+Loading: results_1750_2249.pkl
+Loading: results_2000_2499.pkl
+Loading: results_2250_2749.pkl
+Loading: results_2500_2999.pkl
+Loading: results_2750_3249.pkl
+Loading: results_3000_3499.pkl
+Loading: results_3250_3749.pkl
+Loading: results_3500_3999.pkl
+Loading: results_3750_4249.pkl
+Loading: results_4000_4499.pkl
+Loading: results_4250_4749.pkl
+Loading: results_4500_4999.pkl
+Loading: results_4750_5249.pkl
+Loading: results_5000_5499.pkl
+Loading: results_5250_5749.pkl
+Loading: results_5500_5999.pkl
+Loading: results_5750_6249.pkl
+Loading: results_6000_6499.pkl
+Loading: results_6250_6749.pkl
+Loading: results_6500_6999.pkl
+Loading: results_6750_7249.pkl
+Loading: results_7000_7499.pkl
+Loading: results_7250_7749.pkl
+Loading: results_7500_7999.pkl
+Loading: results_7750_8249.pkl
+Loading: results_8000_8499.pkl
+Loading: results_8250_8749.pkl
+Loading: results_8500_8999.pkl
+Loading: results_8750_9249.pkl
+Loading: results_9000_9499.pkl
+Loading: results_9250_9749.pkl
+Loading: results_9500_9999.pkl
+Loading: results_9750_10249.pkl
+Loading: results_10000_10499.pkl
+Loading: results_10250_10749.pkl
+Loading: results_10500_10999.pkl
+Loading: results_10750_11249.pkl
+Loading: results_11000_11499.pkl
+Loading: results_11250_11749.pkl
+Loading: results_11500_11999.pkl
+Loading: results_11750_12249.pkl
+Loading: results_12000_12499.pkl
+Loading: results_12250_12749.pkl
+Loading: results_12500_12999.pkl
+Loading: results_12750_13249.pkl
+Loading: results_13000_13499.pkl
+Loading: results_13250_13749.pkl
+Loading: results_13500_13999.pkl
+Loading: results_13750_14249.pkl
+Loading: results_14000_14499.pkl
+Loading: results_14250_14749.pkl
+Loading: results_14500_14999.pkl
+Loading: results_14750_15249.pkl
+Loading: results_15000_15499.pkl
+Loading: results_15250_15749.pkl
+Loading: results_15500_15999.pkl
+Loading: results_15750_16249.pkl
+Loading: results_16000_16499.pkl
+Loading: results_16250_16749.pkl
+Loading: results_16500_16999.pkl
+Loading: results_16750_17249.pkl
+Loading: results_17000_17499.pkl
+Loading: results_17250_17749.pkl
+Loading: results_17500_17999.pkl
+Loading: results_17750_18249.pkl
+Loading: results_18000_18499.pkl
+Loading: results_18250_18749.pkl
+Loading: results_18500_18999.pkl
+Loading: results_18750_19249.pkl
+Loading: results_19000_19499.pkl
+Loading: results_19250_19749.pkl
+Loading: results_19500_19999.pkl
+Loading: results_19750_20249.pkl
+Loading: results_20000_20499.pkl
+Loading: results_20250_20749.pkl
+Loading: results_20500_20999.pkl
+Loading: results_20750_21249.pkl
+Loading: results_21000_21499.pkl
+Loading: results_21250_21749.pkl
+Loading: results_21500_21999.pkl
+Loading: results_21750_22249.pkl
+Loading: results_22000_22499.pkl
+Loading: results_22250_22749.pkl
+Loading: results_22500_22999.pkl
+Loading: results_22750_23249.pkl
+Loading: results_23000_23499.pkl
+Loading: results_23250_23749.pkl
+Loading: results_23500_23999.pkl
+Loading: results_23750_24249.pkl
+Loading: results_24000_24499.pkl
+Loading: results_24250_24749.pkl
+Loading: results_24500_24999.pkl
+Loading: results_24750_25249.pkl
+Loading: results_25000_25499.pkl
+Loading: results_25250_25749.pkl
+Loading: results_25500_25999.pkl
+Loading: results_25750_26249.pkl
+Loading: results_26000_26499.pkl
+Loading: results_26250_26749.pkl
+Loading: results_26500_26999.pkl
+Loading: results_26750_27249.pkl
+Loading: results_27000_27499.pkl
+Loading: results_27250_27749.pkl
+Loading: results_27500_27999.pkl
+Loading: results_27750_28249.pkl
+Loading: results_28000_28499.pkl
+Loading: results_28250_28749.pkl
+Loading: results_28500_28999.pkl
+Loading: results_28750_29249.pkl
+Loading: results_29000_29499.pkl
+Loading: results_29250_29749.pkl
+Loading: results_29500_29999.pkl
+Loading: results_29750_30249.pkl
+Loading: results_30000_30499.pkl
+Loading: results_30250_30749.pkl
+Loading: results_30500_30999.pkl
+Loading: results_30750_31249.pkl
+Loading: results_31000_31499.pkl
+Loading: results_31250_31749.pkl
+Loading: results_31500_31999.pkl
+Loading: results_31750_32249.pkl
+Loading: results_32000_32499.pkl
+Loading: results_32250_32749.pkl
+Loading: results_32500_32999.pkl
+Loading: results_32750_33249.pkl
+Loading: results_33000_33499.pkl
+Loading: results_33250_33749.pkl
+Loading: results_33500_33999.pkl
+Loading: results_33750_34249.pkl
+Loading: results_34000_34499.pkl
+Loading: results_34250_34749.pkl
+Loading: results_34500_34999.pkl
+Loading: results_34750_35249.pkl
+Loading: results_35000_35499.pkl
+Loading: results_35250_35749.pkl
+Loading: results_35500_35999.pkl
+Loading: results_35750_36249.pkl
+Loading: results_36000_36499.pkl
+Loading: results_36250_36749.pkl
+Loading: results_36500_36999.pkl
+Loading: results_36750_37249.pkl
+Loading: results_37000_37499.pkl
+Loading: results_37250_37749.pkl
+Loading: results_37500_37999.pkl
+Loading: results_37750_38249.pkl
+Loading: results_38000_38499.pkl
+Loading: results_38250_38749.pkl
+Loading: results_38500_38999.pkl
+Loading: results_38750_39249.pkl
+Loading: results_39000_39499.pkl
+Loading: results_39250_39749.pkl
+Loading: results_39500_39999.pkl
+Loading: results_39750_40249.pkl
+Loading: results_40000_40499.pkl
+Loading: results_40250_40749.pkl
+Loading: results_40500_40999.pkl
+Loading: results_40750_41249.pkl
+Loading: results_41000_41499.pkl
+Loading: results_41250_41749.pkl
+Loading: results_41500_41999.pkl
+Loading: results_41750_42249.pkl
+Loading: results_42000_42499.pkl
+Loading: results_42250_42749.pkl
+Loading: results_42500_42999.pkl
+Loading: results_42750_43249.pkl
+Loading: results_43000_43499.pkl
+Loading: results_43250_43749.pkl
+Loading: results_43500_43999.pkl
+Loading: results_43750_44249.pkl
+Loading: results_44000_44499.pkl
+Loading: results_44250_44749.pkl
+Loading: results_44500_44999.pkl
+Loading: results_44750_45249.pkl
+Loading: results_45000_45499.pkl
+Loading: results_45250_45749.pkl
+Loading: results_45500_45999.pkl
+Loading: results_45750_46249.pkl
+Loading: results_46000_46499.pkl
+Loading: results_46250_46749.pkl
+Loading: results_46500_46999.pkl
+Loading: results_46750_47249.pkl
+Loading: results_47000_47499.pkl
+Loading: results_47250_47749.pkl
+Loading: results_47500_47999.pkl
+Loading: results_47750_48249.pkl
+Loading: results_48000_48499.pkl
+Loading: results_48250_48749.pkl
+Loading: results_48500_48999.pkl
+Loading: results_48750_49249.pkl
+Loading: results_49000_49499.pkl
+Loading: results_49250_49749.pkl
+Loading: results_49500_49999.pkl
+Loading: results_49750_50249.pkl
+Loading: results_50000_50499.pkl
+Loading: results_50250_50749.pkl
+Loading: results_50500_50999.pkl
+Loading: results_50750_51249.pkl
+Loading: results_51000_51499.pkl
+Loading: results_51250_51749.pkl
+Loading: results_51500_51999.pkl
+Loading: results_51750_52249.pkl
+Loading: results_52000_52499.pkl
+Loading: results_52250_52749.pkl
+Loading: results_52500_52999.pkl
+Loading: results_52750_53249.pkl
+Loading: results_53000_53499.pkl
+Loading: results_53250_53749.pkl
+Loading: results_53500_53999.pkl
+Loading: results_53750_54249.pkl
+Loading: results_54000_54499.pkl
+Loading: results_54250_54749.pkl
+Loading: results_54500_54999.pkl
+
+============================================================
+Camera calibration not found for: 01_23_2026_17_00_court2/01_23_2026_16_59_47_000_2_E_01_18_20_30_998
+Starting calibration pipeline...
+============================================================
+
+Found video: /Volumes/ilona_seagate/tennis_dataset/full_dataset/01_23_2026_17_00_court2/01_23_2026_16_59_47_000_2_E_01_18_20_30_998.MOV
+Extracting first frame...
+Extracted frame to /Users/ilonademler/Documents/research/human_motion/caltech-tennis-benchmark/tram/../camera_pose_recovery/calibration_results/court_snapshots/01_23_2026_17_00_court2/01_23_2026_16_59_47_000_2_E_01_18_20_30_998/frame_first.png
+
+Launching court annotator...
+Command: python /Users/ilonademler/Documents/research/human_motion/caltech-tennis-benchmark/tram/../camera_pose_recovery/calibration_results/recover_camera_pose.py --image_path /Users/ilonademler/Documents/research/human_motion/caltech-tennis-benchmark/tram/../camera_pose_recovery/calibration_results/court_snapshots/01_23_2026_17_00_court2/01_23_2026_16_59_47_000_2_E_01_18_20_30_998/frame_first.png --camera_model pinhole --output_dir /Users/ilonademler/Documents/research/human_motion/caltech-tennis-benchmark/tram/../camera_pose_recovery/calibration_results/calibration_results/01_23_2026_17_00_court2/01_23_2026_16_59_47_000_2_E_01_18_20_30_998 --video_path /Volumes/ilona_seagate/tennis_dataset/full_dataset --phmr_results /Volumes/ilona_seagate/tennis_dataset/tram_results/results/01_23_2026_17_00_court2/01_23_2026_16_59_47_000_2_E_01_18_20_30_998/results_0_499.pkl
+
+Failed to create calibration: Camera pose recovery failed with return code 2
+[FAILED - calibration error: Camera pose recovery failed with return code 2] 01_23_2026_17_00_court2/01_23_2026_16_59_47_000_2_E_01_18_20_30_998
+✓ Success: 01_23_2026_17_00_court2 / 01_23_2026_16_59_47_000_2_E_01_18_20_30_998
+------------------------------------------
+
+Processing [2/2]: 03_11_2026_16_30_court1 / 03_11_2026_17_28_19_000_1_W_03_17_47_33_075
+python: can't open file '/Users/ilonademler/Documents/research/human_motion/caltech-tennis-benchmark/tram/../camera_pose_recovery/calibration_results/recover_camera_pose.py': [Errno 2] No such file or directory
+[FAILED - calibration error: Camera pose recovery failed with return code 2] 03_11_2026_16_30_court1/03_11_2026_17_28_19_000_1_W_03_17_47_33_075
+Processing 80 result files
+Loading: results_0_499.pkl
+Loading: results_250_749.pkl
+Loading: results_500_999.pkl
+Loading: results_750_1249.pkl
+Loading: results_1000_1499.pkl
+Loading: results_1250_1749.pkl
+Loading: results_1500_1999.pkl
+Loading: results_1750_2249.pkl
+Loading: results_2000_2499.pkl
+Loading: results_2250_2749.pkl
+Loading: results_2500_2999.pkl
+Loading: results_2750_3249.pkl
+Loading: results_3000_3499.pkl
+Loading: results_3250_3749.pkl
+Loading: results_3500_3999.pkl
+Loading: results_3750_4249.pkl
+Loading: results_4000_4499.pkl
+Loading: results_4250_4749.pkl
+Loading: results_4500_4999.pkl
+Loading: results_4750_5249.pkl
+Loading: results_5000_5499.pkl
+Loading: results_5250_5749.pkl
+Loading: results_5500_5999.pkl
+Loading: results_5750_6249.pkl
+Loading: results_6000_6499.pkl
+Loading: results_6250_6749.pkl
+Loading: results_6500_6999.pkl
+Loading: results_6750_7249.pkl
+Loading: results_7000_7499.pkl
+Loading: results_7250_7749.pkl
+Loading: results_7500_7999.pkl
+Loading: results_7750_8249.pkl
+Loading: results_8000_8499.pkl
+Loading: results_8250_8749.pkl
+Loading: results_8500_8999.pkl
+Loading: results_8750_9249.pkl
+Loading: results_9000_9499.pkl
+Loading: results_9250_9749.pkl
+Loading: results_9500_9999.pkl
+Loading: results_9750_10249.pkl
+Loading: results_10000_10499.pkl
+Loading: results_10250_10749.pkl
+Loading: results_10500_10999.pkl
+Loading: results_10750_11249.pkl
+Loading: results_11000_11499.pkl
+Loading: results_11250_11749.pkl
+Loading: results_11500_11999.pkl
+Loading: results_11750_12249.pkl
+Loading: results_12000_12499.pkl
+Loading: results_12250_12749.pkl
+Loading: results_12500_12999.pkl
+Loading: results_12750_13249.pkl
+Loading: results_13000_13499.pkl
+Loading: results_13250_13749.pkl
+Loading: results_13500_13999.pkl
+Loading: results_13750_14249.pkl
+Loading: results_14000_14499.pkl
+Loading: results_14250_14749.pkl
+Loading: results_14500_14999.pkl
+Loading: results_14750_15249.pkl
+Loading: results_15000_15499.pkl
+Loading: results_15250_15749.pkl
+Loading: results_15500_15999.pkl
+Loading: results_15750_16249.pkl
+Loading: results_16000_16499.pkl
+Loading: results_16250_16749.pkl
+Loading: results_16500_16999.pkl
+Loading: results_16750_17249.pkl
+Loading: results_17000_17499.pkl
+Loading: results_17250_17749.pkl
+Loading: results_17500_17999.pkl
+Loading: results_17750_18249.pkl
+Loading: results_18000_18499.pkl
+Loading: results_18250_18749.pkl
+Loading: results_18500_18999.pkl
+Loading: results_18750_19249.pkl
+Loading: results_19000_19499.pkl
+Loading: results_19250_19749.pkl
+Loading: results_19500_19999.pkl
+Loading: results_19750_20249.pkl
+
+============================================================
+Camera calibration not found for: 03_11_2026_16_30_court1/03_11_2026_17_28_19_000_1_W_03_17_47_33_075
+Starting calibration pipeline...
+============================================================
+
+Found video: /Volumes/ilona_seagate/tennis_dataset/full_dataset/03_11_2026_16_30_court1/03_11_2026_17_28_19_000_1_W_03_17_47_33_075.MOV
+Extracting first frame...
+Extracted frame to /Users/ilonademler/Documents/research/human_motion/caltech-tennis-benchmark/tram/../camera_pose_recovery/calibration_results/court_snapshots/03_11_2026_16_30_court1/03_11_2026_17_28_19_000_1_W_03_17_47_33_075/frame_first.png
+
+Launching court annotator...
+Command: python /Users/ilonademler/Documents/research/human_motion/caltech-tennis-benchmark/tram/../camera_pose_recovery/calibration_results/recover_camera_pose.py --image_path /Users/ilonademler/Documents/research/human_motion/caltech-tennis-benchmark/tram/../camera_pose_recovery/calibration_results/court_snapshots/03_11_2026_16_30_court1/03_11_2026_17_28_19_000_1_W_03_17_47_33_075/frame_first.png --camera_model pinhole --output_dir /Users/ilonademler/Documents/research/human_motion/caltech-tennis-benchmark/tram/../camera_pose_recovery/calibration_results/calibration_results/03_11_2026_16_30_court1/03_11_2026_17_28_19_000_1_W_03_17_47_33_075 --video_path /Volumes/ilona_seagate/tennis_dataset/full_dataset --phmr_results /Volumes/ilona_seagate/tennis_dataset/tram_results/results/03_11_2026_16_30_court1/03_11_2026_17_28_19_000_1_W_03_17_47_33_075/results_0_499.pkl
+
+Failed to create calibration: Camera pose recovery failed with return code 2
+[FAILED - calibration error: Camera pose recovery failed with return code 2] 03_11_2026_16_30_court1/03_11_2026_17_28_19_000_1_W_03_17_47_33_075
+✓ Success: 03_11_2026_16_30_court1 / 03_11_2026_17_28_19_000_1_W_03_17_47_33_075
+------------------------------------------
+
+==========================================
+Processing complete!
+  Total:     2
+  Skipped:   0
+  Processed: 2
+  Failed:    0

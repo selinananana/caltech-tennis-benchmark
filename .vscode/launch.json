@@ -1,0 +1,696 @@
+// debugging camera intrinsics calibration:
+
+
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "1) camera_pose_recovery: recover_camera_pose.py",
+      "type": "python",
+      "request": "launch",
+      "python": "/opt/anaconda3/envs/phmr_pt2.6/bin/python",
+      "cwd": "${workspaceFolder}/camera_pose_recovery",
+      "program": "${workspaceFolder}/camera_pose_recovery/recover_camera_pose.py",
+      "console": "integratedTerminal",
+      "justMyCode": false,
+      "args": [
+        "--image_path",
+        "/Users/ilonademler/Documents/research/human_motion/caltech-tennis-benchmark/camera_pose_recovery/court_snapshots/09_18_2025_16_15_court5/09_18_2025_16_32_04_000_court5_N_01_16_34_02_273/frame_first.png",
+
+        "--camera_model",
+        "pinhole",
+
+        "--phmr_results",
+        "//Volumes/ilona_seagate/tennis_dataset/prompthmr_results/results/09_18_2025_16_15_court5/09_18_2025_16_32_04_000_court5_N_01_16_34_02_273/results_0_499.pkl",
+
+        "--output_dir",
+        "/Users/ilonademler/Documents/research/human_motion/caltech-tennis-benchmark/camera_pose_recovery/calibration_results/09_18_2025_16_15_court5/09_18_2025_16_32_04_000_court5_N_01_16_34_02_273",
+
+        "--video_path",
+        "/Volumes/ilona_seagate/tennis_dataset/full_dataset/09_18_2025_16_15_court5/09_18_2025_16_32_04_000_court5_N_01_16_34_02_273.MOV"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    },
+
+    // /Volumes/ilona_seagate/tennis_dataset/prompthmr_results/results/10_02_2025_08_00_court5/10_02_2025_08_10_35_000_court5_WSW_1_08_16_39_250/world_fuse.pkl
+
+    {
+      "name": "2) prompthmr: scripts/fuse_results.py",
+      "type": "python",
+      "request": "launch",
+      "python": "/opt/anaconda3/envs/phmr_pt2.6/bin/python",
+      "cwd": "${workspaceFolder}/prompthmr",
+      "program": "${workspaceFolder}/prompthmr/scripts/fuse_results.py",
+      "console": "integratedTerminal",
+      "justMyCode": false,
+      "args": [
+        "--folder_name",
+        "09_18_2025_16_15_court5",
+
+        "--video_name",
+        "09_18_2025_16_32_04_000_court5_N_01_16_34_02_273",
+
+        "--pkl_filename",
+        "world_fuse.pkl",
+
+        "--timestamps",
+        "/Volumes/ilona_seagate/tennis_dataset/full_dataset/09_18_2025_16_15_court5/09_18_2025_16_32_04_000_court5_N_01_16_34_02_273_timestamps.npy",
+
+        "--force",
+
+        "--take_subset",
+        "--crop_results", "4",
+
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    },
+
+    {
+      "name": "3) prompthmr: visualize_joints_projected_on_rgb.py",
+      "type": "python",
+      "request": "launch",
+      "python": "/opt/anaconda3/envs/phmr_pt2.6/bin/python",
+      "cwd": "${workspaceFolder}/prompthmr",
+      "program": "${workspaceFolder}/prompthmr/visualization_scripts/visualize_joints_projected_on_rgb.py",
+      "console": "integratedTerminal",
+      "justMyCode": false,
+      "args": [
+        "--world4d_path",
+        "/Volumes/ilona_seagate/tennis_dataset/prompthmr_results/results/09_18_2025_16_15_court5/09_18_2025_16_32_04_000_court5_N_01_16_34_02_273/world_fuse.pkl",
+
+        "--video_path",
+        "/Volumes/ilona_seagate/tennis_dataset/full_dataset/09_18_2025_16_15_court5/09_18_2025_16_32_04_000_court5_N_01_16_34_02_273.MOV",
+
+        "--output_path",
+        "temp_frames/feb_26/rgb_projection/09_18_2025_16_15_court5/09_18_2025_16_32_04_000_court5_N_01_16_34_02_273.mp4",
+
+        "--max_num_frames",
+        "250",
+
+        "--frame_subsample",
+        "1",
+
+        "--camera_idx",
+        "1"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    },
+    {
+      "name": "4) debug: debug_joint_poses.py",
+      "type": "python",
+      "request": "launch",
+      "python": "/opt/anaconda3/envs/phmr_pt2.6/bin/python",
+      "cwd": "${workspaceFolder}/prompthmr",
+      "program": "${workspaceFolder}/prompthmr/debug/debug_joint_poses.py",
+      "console": "integratedTerminal",
+      "justMyCode": false,
+      "args": [
+        "--results_pkl",
+        "/Volumes/ilona_seagate/tennis_dataset/prompthmr_results/results/09_18_2025_16_15_court5/09_18_2025_16_32_04_000_court5_N_01_16_34_02_273/results_0_499.pkl",
+
+        "--calib_json",
+        "${workspaceFolder}/camera_pose_recovery/calibration_results/09_18_2025_16_15_court5/09_18_2025_16_32_04_000_court5_N_01_16_34_02_273/frame_first/frame_first_court_annotations_calibration.json",
+
+        "--video_path",
+        "/Volumes/ilona_seagate/tennis_dataset/full_dataset/09_18_2025_16_15_court5/09_18_2025_16_32_04_000_court5_N_01_16_34_02_273.MOV",
+
+        "--output_dir",
+        "temp_frames/debug_projection/09_18_2025_16_32_04_000_court5_N",
+
+        "--max_frames",
+        "50",
+
+        "--frame_subsample",
+        "5",
+
+        "--save_video"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    },
+
+    {
+      "name": "debug_world4d_joint_poses.py",
+      "type": "python",
+      "request": "launch",
+      "python": "/opt/anaconda3/envs/phmr_pt2.6/bin/python",
+      "cwd": "${workspaceFolder}/prompthmr",
+      "program": "${workspaceFolder}/prompthmr/debug/debug_world4d_joint_poses.py",
+      "console": "integratedTerminal",
+      "justMyCode": false,
+      "args": [
+        "--wham_pkl",
+        "/Volumes/ilona_seagate/tennis_dataset/wham_results/10_16_2025_16_00_court5/10_16_2025_16_48_47_000_court5_E_1_17_24_36_021/raw_output.pkl",
+
+        "--video_path",
+        "/Volumes/ilona_seagate/tennis_dataset/full_dataset/10_16_2025_16_00_court5/10_16_2025_16_48_47_000_court5_E_1_17_24_36_021.MOV",
+
+        "--output_dir",
+        "temp_frames/march_3/debug_projection/10_16_2025_16_48_47_000_court5_E_1_17_24_36_021",
+
+        "--max_frames",
+        "50", 
+
+        // "--frame_subsample",
+        // "5",
+
+        "--save_video"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    },
+
+    {
+      "name": "5) debug: debug_phmr_poses.py",
+      "type": "python",
+      "request": "launch",
+      "python": "/opt/anaconda3/envs/phmr_pt2.6/bin/python",
+      "cwd": "${workspaceFolder}/prompthmr",
+      "program": "${workspaceFolder}/prompthmr/scripts/debug_phmr_resized_img.py",
+      "console": "integratedTerminal",
+      "justMyCode": false,
+      "args": [
+        "--results_pkl",
+        "/Volumes/ilona_seagate/tennis_dataset/prompthmr_results/results/09_18_2025_16_15_court5/09_18_2025_16_32_04_000_court5_N_01_16_34_02_273/results_0_499.pkl",
+
+        // "--calib_json",
+        // "${workspaceFolder}/camera_pose_recovery/calibration_results/09_18_2025_16_15_court5/09_18_2025_16_32_04_000_court5_N_01_16_34_02_273/frame_first/frame_first_court_annotations_calibration.json",
+
+        "--video_path",
+        "/Volumes/ilona_seagate/tennis_dataset/full_dataset/09_18_2025_16_15_court5/09_18_2025_16_32_04_000_court5_N_01_16_34_02_273.MOV",
+
+        "--output_dir",
+        "temp_frames/debug_phmr_res/09_18_2025_16_32_04_000_court5_N",
+
+        "--max_frames",
+        "50",
+
+        "--frame_subsample",
+        "5",
+
+        "--save_video"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    },
+
+    {
+      "name": "PROMPTHMR visualize_time_calibrated_two_processed_world4ds_procrustes_aligned.py",
+      "type": "python",
+      "request": "launch",
+      "python": "/opt/anaconda3/envs/phmr_pt2.6/bin/python",
+      "cwd": "${workspaceFolder}/prompthmr",
+      "program": "${workspaceFolder}/prompthmr/visualization_scripts/visualize_time_calibrated_two_processed_world4ds_procrustes_aligned.py",
+      "console": "integratedTerminal",
+      "justMyCode": false,
+      "args": [
+
+        "--max_fused_frames", "500",
+        "--max_render_frames", "500",
+        "--generate_videos",
+
+       
+
+        "--world4d_path_1",
+        "/Volumes/ilona_seagate/tennis_dataset/prompthmr_results/results/10_16_2025_16_51_court2/10_16_2025_16_48_47_000_court5_E_1_17_24_36_021/world_fuse.pkl",
+
+        "--world4d_path_2",
+        "/Volumes/ilona_seagate/tennis_dataset/prompthmr_results/results/10_16_2025_16_51_court2/10_16_2025_16_48_33_000_court5_E_1_17_38_10_583/world_fuse.pkl",
+
+        "--output_dir",
+        "temp_frames/march_5/prompthmr_calib_video",
+        
+        // "--start_offset", "-300",
+        // "--end_offset", "300",
+
+        // "--offset_step", "100",
+        // "--chunk_size", "1000",
+
+        "--calibrate_frame_subset", "2",
+        "--force",
+
+        // "--max_num_frames", "1800",
+
+        // "--max_fused_frames", "500",
+        // "--max_render_frames", "500",
+        // "--generate_videos"
+
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    },
+
+    {
+      "name": "GVHMR visualize_time_calibrated_two_processed_world4ds_procrustes_aligned.py",
+      "type": "python",
+      "request": "launch",
+      "python": "/opt/anaconda3/envs/phmr_pt2.6/bin/python",
+      "cwd": "${workspaceFolder}/prompthmr",
+      "program": "${workspaceFolder}/prompthmr/visualization_scripts/visualize_time_calibrated_two_processed_world4ds_procrustes_aligned.py",
+      "console": "integratedTerminal",
+      "justMyCode": false,
+      "args": [
+
+        "--world4d_path_1", 
+        "/Volumes/ilona_seagate/tennis_dataset/gvhmr_results/10_16_2025_16_00_court5/10_16_2025_16_48_33_000_court5_E_1_17_38_10_583/world4d_fused.pkl",
+
+        "--world4d_path_2",
+        "/Volumes/ilona_seagate/tennis_dataset/gvhmr_results/10_16_2025_16_00_court5/10_16_2025_16_48_47_000_court5_E_1_17_24_36_021/world4d_fused.pkl",
+
+        "--output_dir",
+        "temp_frames/march_17/gvhmr_calibration_test_full",
+
+        "--calibrate_frame_subset", "2",
+
+        "--video_base_path_1",
+        "/Volumes/ilona_seagate/tennis_dataset/full_dataset/10_16_2025_16_00_court5/10_16_2025_16_48_33_000_court5_E_1_17_38_10_583",
+        "--calib_json_path_1",
+        "${workspaceFolder}/camera_pose_recovery/calibration_results/10_16_2025_16_00_court5/10_16_2025_16_48_33_000_court5_E_1_17_38_10_583/frame_first/frame_first_court_annotations_calibration.json",
+
+        "--video_base_path_2",
+        "/Volumes/ilona_seagate/tennis_dataset/full_dataset/10_16_2025_16_00_court5/10_16_2025_16_48_47_000_court5_E_1_17_24_36_021",
+        "--calib_json_path_2",
+        "${workspaceFolder}/camera_pose_recovery/calibration_results/10_16_2025_16_00_court5/10_16_2025_16_48_47_000_court5_E_1_17_24_36_021/frame_first/frame_first_court_annotations_calibration.json",
+
+        "--force",
+        // "--max_num_frames", "10000",
+
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    },
+
+    {
+      "name": "WHAM visualize_time_calibrated_two_processed_world4ds_procrustes_aligned.py",
+      "type": "python",
+      "request": "launch",
+      "python": "/opt/anaconda3/envs/phmr_pt2.6/bin/python",
+      "cwd": "${workspaceFolder}/prompthmr",
+      "program": "${workspaceFolder}/prompthmr/visualization_scripts/visualize_time_calibrated_two_processed_world4ds_procrustes_aligned.py",
+      "console": "integratedTerminal",
+      "justMyCode": false,
+      "args": [
+
+        "--world4d_path_1",
+        "/Volumes/ilona_seagate/tennis_dataset/wham_results/results/10_16_2025_16_00_court5/10_16_2025_16_48_47_000_court5_E_1_17_24_36_021/world_fuse.pkl",
+
+        "--world4d_path_2",
+        "/Volumes/ilona_seagate/tennis_dataset/wham_results/results/10_16_2025_16_00_court5/10_16_2025_16_48_33_000_court5_E_1_17_38_10_583/world_fuse.pkl",
+
+        "--output_dir",
+        "temp_frames/march_15/wham_calibration_test/10_16_2025_16_00_court5",
+
+        "start_offset", "-1000",
+        "--end_offset", "1000",
+        "--offset_step", "100",
+        "--chunk_size", "1000",
+
+        "--calibrate_frame_subset", "4",
+
+        "--video_base_path_1",
+        "/Volumes/ilona_seagate/tennis_dataset/full_dataset/10_16_2025_16_00_court5/10_16_2025_16_48_33_000_court5_E_1_17_38_10_583",
+        "--calib_json_path_1",
+        "${workspaceFolder}/camera_pose_recovery/calibration_results/10_16_2025_16_00_court5/10_16_2025_16_48_33_000_court5_E_1_17_38_10_583/frame_first/frame_first_court_annotations_calibration.json",
+        "--timestamps_path_1",
+        "/Volumes/ilona_seagate/tennis_dataset/full_dataset/10_16_2025_16_00_court5/10_16_2025_16_48_33_000_court5_E_1_17_38_10_583_timestamps.npy",
+
+        "--video_base_path_2",
+        "/Volumes/ilona_seagate/tennis_dataset/full_dataset/10_16_2025_16_00_court5/10_16_2025_16_48_47_000_court5_E_1_17_24_36_021",
+        "--calib_json_path_2",
+        "${workspaceFolder}/camera_pose_recovery/calibration_results/10_16_2025_16_00_court5/10_16_2025_16_48_47_000_court5_E_1_17_24_36_021/frame_first/frame_first_court_annotations_calibration.json",
+        "--timestamps_path_2",
+        "/Volumes/ilona_seagate/tennis_dataset/full_dataset/10_16_2025_16_00_court5/10_16_2025_16_48_47_000_court5_E_1_17_24_36_021_timestamps.npy",
+
+        "--smpl_model", "smpl",
+
+        // "--force"
+
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    },
+
+    {
+      "name": "7) debug: visualize_time_calibrated_processed_world4ds_multialign.py",
+      "type": "python",
+      "request": "launch",
+      "python": "/opt/anaconda3/envs/phmr_pt2.6/bin/python",
+      "cwd": "${workspaceFolder}/prompthmr",
+      "program": "${workspaceFolder}/prompthmr/visualization_scripts/visualize_time_calibrated_processed_world4ds_multialign.py",
+      "console": "integratedTerminal",
+      "justMyCode": false,
+      "args": [
+
+        "--world4d_paths",
+        "/Volumes/ilona_seagate/tennis_dataset/prompthmr_results/results/10_02_2025_08_00_court5/10_02_2025_08_10_35_000_court5_WSW_1_08_16_39_250/world_fuse.pkl",
+        "/Volumes/ilona_seagate/tennis_dataset/prompthmr_results/results/10_02_2025_08_00_court5/10_02_2025_08_10_09_000_court3_E_1_08_16_04_526/world_fuse.pkl",
+        "/Volumes/ilona_seagate/tennis_dataset/prompthmr_results/results/10_02_2025_08_00_court5/10_02_2025_08_14_59_000_court5_N_2_08_30_22_535/world_fuse.pkl",
+
+        "--output_dir",
+        "temp_frames/march_1/calibrate_3_camera_fusion/10_02_2025_08_00_court5",
+        
+        // "--start_offset", "-300",
+        // "--end_offset", "300",
+
+        // "--offset_step", "100",
+        // "--chunk_size", "1000",
+
+        "--calibrate_frame_subset", "2",
+
+        "--max_num_frames", "1000",
+
+        // "--max_fused_frames", "500",
+        // "--max_render_frames", "500",
+        // "--generate_videos"
+
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    },
+
+    {
+      "name": "10) debug: debug_foot_contact_points.py",
+      "type": "python",
+      "request": "launch",
+      "python": "/opt/anaconda3/envs/phmr_pt2.6/bin/python",
+      "cwd": "${workspaceFolder}/prompthmr",
+      "program": "${workspaceFolder}/prompthmr/debug/debug_foot_contact_points.py",
+      "console": "integratedTerminal",
+      "justMyCode": false,
+      "args": [
+
+        "--world4d_path",
+        // "/Volumes/ilona_seagate/tennis_dataset/prompthmr_results/results/10_16_2025_16_51_court2/10_16_2025_16_48_47_000_court5_E_1_17_24_36_021/world_fuse.pkl",
+        "/Volumes/ilona_seagate/tennis_dataset/prompthmr_results/results/10_16_2025_16_51_court2/10_16_2025_16_48_33_000_court5_E_1_17_38_10_583/world_fuse.pkl",
+        // "/Volumes/ilona_seagate/tennis_dataset/prompthmr_results/results/10_02_2025_08_00_court5/10_02_2025_08_10_35_000_court5_WSW_1_08_16_39_250/world_fuse.pkl",
+
+        "--output_dir",
+        "temp_frames/feb_28/footwork/10_16_2025_16_48_47_000_court5_E_1_17_24_36_021",
+        
+        "--contact_threshold", "0.05",
+        "--max_frames", "1300",
+
+        "--generate_video",
+        "--max_video_frames", "100",
+        "--fps", "30",
+
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    },
+
+    {
+      "name": "phmr viser",
+      "type": "python",
+      "request": "launch",
+      "python": "/opt/anaconda3/envs/phmr_pt2.6/bin/python",
+      "cwd": "${workspaceFolder}/prompthmr",
+      "program": "${workspaceFolder}/prompthmr/court_visualization/run_court_viser.py",
+      "console": "integratedTerminal",
+      "justMyCode": false,
+      "args": [
+
+        "--world4d_fused_path", "temp_frames/march_5/prompthmr_calib_video/world4d_fused.pkl",
+
+        // 2 CAMERAS:
+        "--world4d_cam_paths", 
+        "temp_frames/march_5/prompthmr_calib_video/w1_aligned.pkl",
+        "temp_frames/march_5/prompthmr_calib_video/w2_aligned.pkl",
+
+        "--video_paths",
+        "/Volumes/ilona_seagate/tennis_dataset/full_dataset/10_16_2025_16_00_court5/10_16_2025_16_48_47_000_court5_E_1_17_24_36_021.MOV",
+        "/Volumes/ilona_seagate/tennis_dataset/full_dataset/10_16_2025_16_00_court5/10_16_2025_16_48_33_000_court5_E_1_17_38_10_583.MOV",
+
+        "--center_frame", "11100",
+        "--frame_subsample", "3",
+
+        "--shift_floor_down",
+        "--model_type", "smplx",
+        "--snippet_size", "900"
+
+        // "--save_projections_dir", "temp_frames/march_11/proj_out"
+        
+        // "--world4d_cam_paths", 
+        // "temp_frames/march_3/calibrate_3_camera_fusion/10_02_2025_08_00_court5/w0_aligned.pkl",
+        // "temp_frames/march_3/calibrate_3_camera_fusion/10_02_2025_08_00_court5/w1_aligned.pkl",
+        // "temp_frames/march_3/calibrate_3_camera_fusion/10_02_2025_08_00_court5/w2_aligned.pkl",
+
+        // "--video_paths",
+        // "/Volumes/ilona_seagate/tennis_dataset/full_dataset/10_02_2025_08_00_court5/10_02_2025_08_10_35_000_court5_WSW_1_08_16_39_250.MOV",
+        // "/Volumes/ilona_seagate/tennis_dataset/full_dataset/10_02_2025_08_00_court5/10_02_2025_08_10_09_000_court3_E_1_08_16_04_526.MOV",
+        // "/Volumes/ilona_seagate/tennis_dataset/full_dataset/10_02_2025_08_00_court5/10_02_2025_08_14_59_000_court5_N_2_08_30_22_535.MOV"
+
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    },
+
+    {
+      "name": "WHAM run_two_camera_alignment.sh (single pair)",
+      "type": "python",
+      "request": "launch",
+      "python": "/opt/anaconda3/envs/phmr_pt2.6/bin/python",
+      "cwd": "${workspaceFolder}/prompthmr",
+      "program": "${workspaceFolder}/prompthmr/visualization_scripts/visualize_time_calibrated_two_processed_world4ds_procrustes_aligned.py",
+      "console": "integratedTerminal",
+      "justMyCode": false,
+      "args": [
+        "--world4d_path_1",
+        "/Volumes/ilona_seagate/tennis_dataset/wham_results/results/10_16_2025_16_00_court5/10_16_2025_16_48_47_000_court5_E_1_17_24_36_021/world_fuse.pkl",
+
+        "--world4d_path_2",
+        "/Volumes/ilona_seagate/tennis_dataset/wham_results/results/10_16_2025_16_00_court5/10_16_2025_16_48_33_000_court5_E_1_17_38_10_583/world_fuse.pkl",
+
+        "--output_dir",
+        "temp_frames/march_11/wham/mini_two_cam_fusion/10_16_2025_16_00_court5/10_16_2025_16_48_47_000_court5_E_1_17_24_36_021__10_16_2025_16_48_33_000_court5_E_1_17_38_10_583",
+
+        "--start_offset", "-1000",
+        "--end_offset", "1000",
+        "--offset_step", "100",
+        "--chunk_size", "1000",
+
+        "--calibrate_frame_subset", "4",
+        "--smpl_model", "smpl",
+
+        "--video_base_path_1",
+        "/Volumes/ilona_seagate/tennis_dataset/full_dataset/10_16_2025_16_00_court5/10_16_2025_16_48_47_000_court5_E_1_17_24_36_021",
+        "--timestamps_path_1",
+        "/Volumes/ilona_seagate/tennis_dataset/full_dataset/10_16_2025_16_00_court5/10_16_2025_16_48_47_000_court5_E_1_17_24_36_021_timestamps.npy",
+
+        "--video_base_path_2",
+        "/Volumes/ilona_seagate/tennis_dataset/full_dataset/10_16_2025_16_00_court5/10_16_2025_16_48_33_000_court5_E_1_17_38_10_583",
+        "--timestamps_path_2",
+        "/Volumes/ilona_seagate/tennis_dataset/full_dataset/10_16_2025_16_00_court5/10_16_2025_16_48_33_000_court5_E_1_17_38_10_583_timestamps.npy",
+
+        // "--force"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    },
+
+    {
+      "name": "wham viser",
+      "type": "python",
+      "request": "launch",
+      "python": "/opt/anaconda3/envs/phmr_pt2.6/bin/python",
+      "cwd": "${workspaceFolder}/prompthmr",
+      "program": "${workspaceFolder}/prompthmr/court_visualization/run_court_viser.py",
+      "console": "integratedTerminal",
+      "justMyCode": false,
+      "args": [
+
+        "--world4d_fused_path", "temp_frames/march_5/wham_calibration_test/10_16_2025_16_00_court5/world4d_fused.pkl",
+
+        // 2 CAMERAS:
+        "--world4d_cam_paths", 
+        "temp_frames/march_5/wham_calibration_test/10_16_2025_16_00_court5/w1_aligned.pkl",
+        "temp_frames/march_5/wham_calibration_test/10_16_2025_16_00_court5/w2_aligned.pkl",
+
+        "--video_paths",
+        "/Volumes/ilona_seagate/tennis_dataset/full_dataset/10_16_2025_16_00_court5/10_16_2025_16_48_47_000_court5_E_1_17_24_36_021.MOV",
+        "/Volumes/ilona_seagate/tennis_dataset/full_dataset/10_16_2025_16_00_court5/10_16_2025_16_48_33_000_court5_E_1_17_38_10_583.MOV",
+
+        "--center_frame", "11100",
+
+        // "--shift_floor_down",
+        "--model_type", "smpl",
+
+        // "--save_projections_dir", "temp_frames/march_11/proj_out"
+        
+        // "--world4d_cam_paths", 
+        // "temp_frames/march_3/calibrate_3_camera_fusion/10_02_2025_08_00_court5/w0_aligned.pkl",
+        // "temp_frames/march_3/calibrate_3_camera_fusion/10_02_2025_08_00_court5/w1_aligned.pkl",
+        // "temp_frames/march_3/calibrate_3_camera_fusion/10_02_2025_08_00_court5/w2_aligned.pkl",
+
+        // "--video_paths",
+        // "/Volumes/ilona_seagate/tennis_dataset/full_dataset/10_02_2025_08_00_court5/10_02_2025_08_10_35_000_court5_WSW_1_08_16_39_250.MOV",
+        // "/Volumes/ilona_seagate/tennis_dataset/full_dataset/10_02_2025_08_00_court5/10_02_2025_08_10_09_000_court3_E_1_08_16_04_526.MOV",
+        // "/Volumes/ilona_seagate/tennis_dataset/full_dataset/10_02_2025_08_00_court5/10_02_2025_08_14_59_000_court5_N_2_08_30_22_535.MOV"
+
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+
+
+  ],
+
+  "compounds": [
+    {
+      "name": "Run all (camera pose -> fuse -> visualize)",
+      "configurations": [
+        "1) camera_pose_recovery: recover_camera_pose.py",
+        "2) prompthmr: scripts/fuse_results.py",
+        "3) prompthmr: visualize_joints_projected_on_rgb.py"
+      ],
+      "stopAll": true
+    }
+  ]
+}
+
+
+// {
+//     "version": "0.2.0",
+//     "configurations": [
+//         {
+//             "name": "Python Debugger: Current File",
+//             "type": "debugpy",
+//             "request": "launch",
+//             "program": "${file}",
+//             "console": "integratedTerminal",
+//             "justMyCode": false,
+//             "python": "/opt/anaconda3/envs/phmr_pt2.6/bin/python",
+//             "args": [
+                
+//                 "--results", "/Volumes/ilona_seagate/tennis_dataset/prompthmr_results/results",
+//                 "--source", "/Volumes/ilona_seagate/tennis_dataset/full_dataset",
+//                 "--pose_fusion", "../prompthmr/temp_frames/feb_10/multicam_fusion3",
+//                 "--output", "dataset_summary"
+
+//             ],
+//             "cwd": "${workspaceFolder}/dataset_summary"
+//         }
+//     ]
+// }
+
+
+// temporal alignment:
+
+// {
+//     "version": "0.2.0",
+//     "configurations": [
+//         {
+//             "name": "Python Debugger: Current File",
+//             "type": "debugpy",
+//             "request": "launch",
+//             "program": "${file}",
+//             "console": "integratedTerminal",
+//             "justMyCode": false,
+//             "python": "/opt/anaconda3/envs/phmr_pt2.6/bin/python",
+//             "args": [
+//                 "--world4d_path_1", "prompthmr/results/09_18_2025_16_15_court5/09_18_2025_17_22_41_000_court5_W_01_17_24_57_243/world_fuse.pkl",
+//                 "--world4d_path_2", "prompthmr/results/09_18_2025_16_15_court5/09_18_2025_17_22_37_000_court5_E_01_17_25_04_395/world_fuse.pkl",
+//                 "--output_dir", "prompthmr/temp_frames/feb_9/testing/09_18_2025_16_15_court5/09_18_2025_17_22_41_000_court5_W_01_17_24_57_243__09_18_2025_17_22_37_000_court5_E_01_17_25_04_395",
+//                 "--start_offset", "-1000",
+//                 "--end_offset", "1000",
+//                 "--offset_step", "100",
+//                 "--chunk_size", "1000",
+//                 "--calibrate_frame_subset", "2",
+//                 "--force",
+//                 // "--max_render_frames", "200",
+//                 //  "--generate_videos",
+//                 // "--num_best_snippets", "2",
+//                 // "--num_worst_snippets", "2",  
+//             ],
+//             "cwd": "${workspaceFolder}"
+//         }
+//     ]
+// }
+
+// {
+//     "version": "0.2.0",
+//     "configurations": [
+//       {
+//         "name": "Python Debugger: Current File",
+//         "type": "debugpy",
+//         "request": "launch",
+//         "program": "${file}",
+//         "console": "integratedTerminal",
+//         "justMyCode": false,
+//         "python": "/data/ilona/anaconda3/envs/phmr_pt26/bin/python",
+//         "args": [
+//           "--input_video",
+//           "../data/test_video/08_26_2025_10_31_03_000_court3_E_1_10_31.MOV",
+//           "--run_viser"
+//         ],
+//         "cwd": "/data/ilona/code/human_pose/caltech-tennis-benchmark/prompthmr",
+//         "env": {
+//           "CUDA_VISIBLE_DEVICES": "0,1" // e.g., expose GPU 0
+//         }
+//       }
+//     ]
+//   }
+
+// {
+//   "version": "0.2.0",
+//   "configurations": [
+//     {
+//       "name": "Python Debugger: Current File",
+//       "type": "debugpy",
+//       "request": "launch",
+//       "program": "${file}",
+//       "console": "integratedTerminal",
+//       "justMyCode": false,
+//       "python": "/data/ilona/anaconda3/envs/phmr_pt26/bin/python",
+//       "args": [],
+//       "cwd": "/data/ilona/code/human_pose/caltech-tennis-benchmark/prompthmr",
+//       "env": {
+//         "CUDA_VISIBLE_DEVICES": "0" // e.g., expose GPU 0
+//       }
+//     }
+//   ]
+// }
+  
+// {
+//     "version": "0.2.0",
+//     "configurations": [
+//         {
+//             "name": "Python Debugger: Current File",
+//             "type": "debugpy",
+//             "request": "launch",
+//             "program": "${file}",
+//             "console": "integratedTerminal",
+//             "justMyCode": false,
+//             "python": "/data/ilona/anaconda3/envs/phmr_pt26/bin/python",
+//             "args": [
+//                 "--input-video1", "/data/ilona/datasets/tennis_datasets/tmp_aligned/09_18_2025_16_15_court5_NE_01.mp4",
+//                 "--input-video2", "/data/ilona/datasets/tennis_datasets/tmp_aligned/09_18_2025_16_15_court5_NW_01.mp4",
+//                 "--timestamps1", "/data/ilona/datasets/tennis_datasets/tmp_aligned/09_18_2025_16_15_court5_NE_01_timestamps.npy",
+//                 "--timestamps2", "/data/ilona/datasets/tennis_datasets/tmp_aligned/09_18_2025_16_15_court5_NW_01_timestamps.npy",
+//                 "--separation", "0.0"
+//             ],
+//             "cwd": "${workspaceFolder}",
+//             "env": {
+//                 "CUDA_VISIBLE_DEVICES": "0"   // e.g., expose GPUs 0 and 1
+//                 // "CUDA_VISIBLE_DEVICES": "0,1"   // e.g., expose GPUs 0 and 1
+//             }
+//         }
+//     ]
+// }

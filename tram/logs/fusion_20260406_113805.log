@@ -1,0 +1,1808 @@
+Logging to: /Users/ilonademler/Documents/research/human_motion/caltech-tennis-benchmark/tram/logs/fusion_20260406_113805.log
+Found 2 folder/video combinations to process
+Force mode: overwriting existing world4d_fused.pkl
+==========================================
+
+Processing [1/2]: 01_23_2026_17_00_court2 / 01_23_2026_16_59_47_000_2_E_01_18_20_30_998
+Processing 219 result files
+Loading: results_0_499.pkl
+Loading: results_250_749.pkl
+Loading: results_500_999.pkl
+Loading: results_750_1249.pkl
+Loading: results_1000_1499.pkl
+Loading: results_1250_1749.pkl
+Loading: results_1500_1999.pkl
+Loading: results_1750_2249.pkl
+Loading: results_2000_2499.pkl
+Loading: results_2250_2749.pkl
+Loading: results_2500_2999.pkl
+Loading: results_2750_3249.pkl
+Loading: results_3000_3499.pkl
+Loading: results_3250_3749.pkl
+Loading: results_3500_3999.pkl
+Loading: results_3750_4249.pkl
+Loading: results_4000_4499.pkl
+Loading: results_4250_4749.pkl
+Loading: results_4500_4999.pkl
+Loading: results_4750_5249.pkl
+Loading: results_5000_5499.pkl
+Loading: results_5250_5749.pkl
+Loading: results_5500_5999.pkl
+Loading: results_5750_6249.pkl
+Loading: results_6000_6499.pkl
+Loading: results_6250_6749.pkl
+Loading: results_6500_6999.pkl
+Loading: results_6750_7249.pkl
+Loading: results_7000_7499.pkl
+Loading: results_7250_7749.pkl
+Loading: results_7500_7999.pkl
+Loading: results_7750_8249.pkl
+Loading: results_8000_8499.pkl
+Loading: results_8250_8749.pkl
+Loading: results_8500_8999.pkl
+Loading: results_8750_9249.pkl
+Loading: results_9000_9499.pkl
+Loading: results_9250_9749.pkl
+Loading: results_9500_9999.pkl
+Loading: results_9750_10249.pkl
+Loading: results_10000_10499.pkl
+Loading: results_10250_10749.pkl
+Loading: results_10500_10999.pkl
+Loading: results_10750_11249.pkl
+Loading: results_11000_11499.pkl
+Loading: results_11250_11749.pkl
+Loading: results_11500_11999.pkl
+Loading: results_11750_12249.pkl
+Loading: results_12000_12499.pkl
+Loading: results_12250_12749.pkl
+Loading: results_12500_12999.pkl
+Loading: results_12750_13249.pkl
+Loading: results_13000_13499.pkl
+Loading: results_13250_13749.pkl
+Loading: results_13500_13999.pkl
+Loading: results_13750_14249.pkl
+Loading: results_14000_14499.pkl
+Loading: results_14250_14749.pkl
+Loading: results_14500_14999.pkl
+Loading: results_14750_15249.pkl
+Loading: results_15000_15499.pkl
+Loading: results_15250_15749.pkl
+Loading: results_15500_15999.pkl
+Loading: results_15750_16249.pkl
+Loading: results_16000_16499.pkl
+Loading: results_16250_16749.pkl
+Loading: results_16500_16999.pkl
+Loading: results_16750_17249.pkl
+Loading: results_17000_17499.pkl
+Loading: results_17250_17749.pkl
+Loading: results_17500_17999.pkl
+Loading: results_17750_18249.pkl
+Loading: results_18000_18499.pkl
+Loading: results_18250_18749.pkl
+Loading: results_18500_18999.pkl
+Loading: results_18750_19249.pkl
+Loading: results_19000_19499.pkl
+Loading: results_19250_19749.pkl
+Loading: results_19500_19999.pkl
+Loading: results_19750_20249.pkl
+Loading: results_20000_20499.pkl
+Loading: results_20250_20749.pkl
+Loading: results_20500_20999.pkl
+Loading: results_20750_21249.pkl
+Loading: results_21000_21499.pkl
+Loading: results_21250_21749.pkl
+Loading: results_21500_21999.pkl
+Loading: results_21750_22249.pkl
+Loading: results_22000_22499.pkl
+Loading: results_22250_22749.pkl
+Loading: results_22500_22999.pkl
+Loading: results_22750_23249.pkl
+Loading: results_23000_23499.pkl
+Loading: results_23250_23749.pkl
+Loading: results_23500_23999.pkl
+Loading: results_23750_24249.pkl
+Loading: results_24000_24499.pkl
+Loading: results_24250_24749.pkl
+Loading: results_24500_24999.pkl
+Loading: results_24750_25249.pkl
+Loading: results_25000_25499.pkl
+Loading: results_25250_25749.pkl
+Loading: results_25500_25999.pkl
+Loading: results_25750_26249.pkl
+Loading: results_26000_26499.pkl
+Loading: results_26250_26749.pkl
+Loading: results_26500_26999.pkl
+Loading: results_26750_27249.pkl
+Loading: results_27000_27499.pkl
+Loading: results_27250_27749.pkl
+Loading: results_27500_27999.pkl
+Loading: results_27750_28249.pkl
+Loading: results_28000_28499.pkl
+Loading: results_28250_28749.pkl
+Loading: results_28500_28999.pkl
+Loading: results_28750_29249.pkl
+Loading: results_29000_29499.pkl
+Loading: results_29250_29749.pkl
+Loading: results_29500_29999.pkl
+Loading: results_29750_30249.pkl
+Loading: results_30000_30499.pkl
+Loading: results_30250_30749.pkl
+Loading: results_30500_30999.pkl
+Loading: results_30750_31249.pkl
+Loading: results_31000_31499.pkl
+Loading: results_31250_31749.pkl
+Loading: results_31500_31999.pkl
+Loading: results_31750_32249.pkl
+Loading: results_32000_32499.pkl
+Loading: results_32250_32749.pkl
+Loading: results_32500_32999.pkl
+Loading: results_32750_33249.pkl
+Loading: results_33000_33499.pkl
+Loading: results_33250_33749.pkl
+Loading: results_33500_33999.pkl
+Loading: results_33750_34249.pkl
+Loading: results_34000_34499.pkl
+Loading: results_34250_34749.pkl
+Loading: results_34500_34999.pkl
+Loading: results_34750_35249.pkl
+Loading: results_35000_35499.pkl
+Loading: results_35250_35749.pkl
+Loading: results_35500_35999.pkl
+Loading: results_35750_36249.pkl
+Loading: results_36000_36499.pkl
+Loading: results_36250_36749.pkl
+Loading: results_36500_36999.pkl
+Loading: results_36750_37249.pkl
+Loading: results_37000_37499.pkl
+Loading: results_37250_37749.pkl
+Loading: results_37500_37999.pkl
+Loading: results_37750_38249.pkl
+Loading: results_38000_38499.pkl
+Loading: results_38250_38749.pkl
+Loading: results_38500_38999.pkl
+Loading: results_38750_39249.pkl
+Loading: results_39000_39499.pkl
+Loading: results_39250_39749.pkl
+Loading: results_39500_39999.pkl
+Loading: results_39750_40249.pkl
+Loading: results_40000_40499.pkl
+Loading: results_40250_40749.pkl
+Loading: results_40500_40999.pkl
+Loading: results_40750_41249.pkl
+Loading: results_41000_41499.pkl
+Loading: results_41250_41749.pkl
+Loading: results_41500_41999.pkl
+Loading: results_41750_42249.pkl
+Loading: results_42000_42499.pkl
+Loading: results_42250_42749.pkl
+Loading: results_42500_42999.pkl
+Loading: results_42750_43249.pkl
+Loading: results_43000_43499.pkl
+Loading: results_43250_43749.pkl
+Loading: results_43500_43999.pkl
+Loading: results_43750_44249.pkl
+Loading: results_44000_44499.pkl
+Loading: results_44250_44749.pkl
+Loading: results_44500_44999.pkl
+Loading: results_44750_45249.pkl
+Loading: results_45000_45499.pkl
+Loading: results_45250_45749.pkl
+Loading: results_45500_45999.pkl
+Loading: results_45750_46249.pkl
+Loading: results_46000_46499.pkl
+Loading: results_46250_46749.pkl
+Loading: results_46500_46999.pkl
+Loading: results_46750_47249.pkl
+Loading: results_47000_47499.pkl
+Loading: results_47250_47749.pkl
+Loading: results_47500_47999.pkl
+Loading: results_47750_48249.pkl
+Loading: results_48000_48499.pkl
+Loading: results_48250_48749.pkl
+Loading: results_48500_48999.pkl
+Loading: results_48750_49249.pkl
+Loading: results_49000_49499.pkl
+Loading: results_49250_49749.pkl
+Loading: results_49500_49999.pkl
+Loading: results_49750_50249.pkl
+Loading: results_50000_50499.pkl
+Loading: results_50250_50749.pkl
+Loading: results_50500_50999.pkl
+Loading: results_50750_51249.pkl
+Loading: results_51000_51499.pkl
+Loading: results_51250_51749.pkl
+Loading: results_51500_51999.pkl
+Loading: results_51750_52249.pkl
+Loading: results_52000_52499.pkl
+Loading: results_52250_52749.pkl
+Loading: results_52500_52999.pkl
+Loading: results_52750_53249.pkl
+Loading: results_53000_53499.pkl
+Loading: results_53250_53749.pkl
+Loading: results_53500_53999.pkl
+Loading: results_53750_54249.pkl
+Loading: results_54000_54499.pkl
+Loading: results_54250_54749.pkl
+Loading: results_54500_54999.pkl
+Loading timestamps from /Volumes/ilona_seagate/tennis_dataset/full_dataset/01_23_2026_17_00_court2/01_23_2026_16_59_47_000_2_E_01_18_20_30_998_timestamps.npy
+Original video resolution: 1920x1080
+
+K_phmr scaled to original video resolution (scale_y=1.0000):
+[[1.92e+03 0.00e+00 9.60e+02]
+ [0.00e+00 1.92e+03 5.40e+02]
+ [0.00e+00 0.00e+00 1.00e+00]]
+K_calib (from court calibration):
+[[1.65510045e+03 0.00000000e+00 9.60000000e+02]
+ [0.00000000e+00 1.65510045e+03 5.40000000e+02]
+ [0.00000000e+00 0.00000000e+00 1.00000000e+00]]
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 14079720 -> full 0
+Final mapping: {14079720: 0}
+Full PIDs: [np.int64(0)]
+Curr PIDs: [np.int64(4449197)]
+  curr 4449197 <-> full 0: dist=0.023m, frames=245
+  MATCHED: curr 4449197 -> full 0 (dist=0.023m)
+PID mapping: {np.int64(4449197): np.int64(0)}
+Final mapping: {np.int64(4449197): np.int64(0)}
+Full PIDs: [np.int64(0)]
+Curr PIDs: [np.int64(874583)]
+  curr 874583 <-> full 0: dist=0.012m, frames=250
+  MATCHED: curr 874583 -> full 0 (dist=0.012m)
+PID mapping: {np.int64(874583): np.int64(0)}
+Final mapping: {np.int64(874583): np.int64(0)}
+Full PIDs: [np.int64(0)]
+Curr PIDs: [np.int64(4309762)]
+  curr 4309762 <-> full 0: dist=0.019m, frames=250
+  MATCHED: curr 4309762 -> full 0 (dist=0.019m)
+PID mapping: {np.int64(4309762): np.int64(0)}
+Final mapping: {np.int64(4309762): np.int64(0)}
+Full PIDs: [np.int64(0)]
+Curr PIDs: [np.int64(1777445)]
+  curr 1777445 <-> full 0: dist=0.042m, frames=250
+  MATCHED: curr 1777445 -> full 0 (dist=0.042m)
+PID mapping: {np.int64(1777445): np.int64(0)}
+Final mapping: {np.int64(1777445): np.int64(0)}
+Full PIDs: [np.int64(0)]
+Curr PIDs: [np.int64(13799933)]
+  curr 13799933 <-> full 0: dist=0.076m, frames=40
+  MATCHED: curr 13799933 -> full 0 (dist=0.076m)
+PID mapping: {np.int64(13799933): np.int64(0)}
+Final mapping: {np.int64(13799933): np.int64(0)}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 393412 -> full 1
+Final mapping: {393412: 1}
+Full PIDs: [np.int64(1)]
+Curr PIDs: [np.int64(13524098)]
+  curr 13524098 <-> full 1: dist=0.039m, frames=175
+  MATCHED: curr 13524098 -> full 1 (dist=0.039m)
+PID mapping: {np.int64(13524098): np.int64(1)}
+Final mapping: {np.int64(13524098): np.int64(1)}
+Full PIDs: [np.int64(1)]
+Curr PIDs: [np.int64(8822313)]
+  curr 8822313 <-> full 1: dist=0.052m, frames=143
+  MATCHED: curr 8822313 -> full 1 (dist=0.052m)
+PID mapping: {np.int64(8822313): np.int64(1)}
+Final mapping: {np.int64(8822313): np.int64(1)}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 2461959 -> full 2
+Final mapping: {2461959: 2}
+Full PIDs: [np.int64(2)]
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 9738354 -> full 3
+Final mapping: {9738354: 3}
+Full PIDs: [np.int64(3)]
+Curr PIDs: [np.int64(15786518)]
+  curr 15786518 <-> full 3: dist=0.071m, frames=96
+  MATCHED: curr 15786518 -> full 3 (dist=0.071m)
+PID mapping: {np.int64(15786518): np.int64(3)}
+Final mapping: {np.int64(15786518): np.int64(3)}
+Full PIDs: [np.int64(3)]
+Curr PIDs: [np.int64(2667614)]
+  curr 2667614 <-> full 3: dist=0.060m, frames=50
+  MATCHED: curr 2667614 -> full 3 (dist=0.060m)
+PID mapping: {np.int64(2667614): np.int64(3)}
+Final mapping: {np.int64(2667614): np.int64(3)}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 4794317 -> full 4
+Final mapping: {4794317: 4}
+Full PIDs: [np.int64(4)]
+Curr PIDs: [np.int64(7544644)]
+  curr 7544644 <-> full 4: dist=0.055m, frames=68
+  MATCHED: curr 7544644 -> full 4 (dist=0.055m)
+PID mapping: {np.int64(7544644): np.int64(4)}
+Final mapping: {np.int64(7544644): np.int64(4)}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 10397361 -> full 5
+Final mapping: {10397361: 5}
+Full PIDs: [np.int64(5)]
+Curr PIDs: [np.int64(16653606)]
+  curr 16653606 <-> full 5: dist=0.071m, frames=26
+  MATCHED: curr 16653606 -> full 5 (dist=0.071m)
+PID mapping: {np.int64(16653606): np.int64(5)}
+Final mapping: {np.int64(16653606): np.int64(5)}
+Full PIDs: [np.int64(5)]
+Curr PIDs: [np.int64(899276)]
+  curr 899276 <-> full 5: dist=0.056m, frames=168
+  MATCHED: curr 899276 -> full 5 (dist=0.056m)
+PID mapping: {np.int64(899276): np.int64(5)}
+Final mapping: {np.int64(899276): np.int64(5)}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 13860780 -> full 6
+Final mapping: {13860780: 6}
+Full PIDs: [np.int64(6)]
+Curr PIDs: [np.int64(4770461)]
+PID mapping: {}
+  New person: curr 4770461 -> full 7
+Final mapping: {4770461: 7}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 8752465 -> full 8
+Final mapping: {8752465: 8}
+Full PIDs: [np.int64(8)]
+Curr PIDs: [np.int64(12330707)]
+PID mapping: {}
+  New person: curr 12330707 -> full 9
+Final mapping: {12330707: 9}
+Full PIDs: [np.int64(9)]
+Curr PIDs: [np.int64(965421)]
+  curr 965421 <-> full 9: dist=0.071m, frames=38
+  MATCHED: curr 965421 -> full 9 (dist=0.071m)
+PID mapping: {np.int64(965421): np.int64(9)}
+Final mapping: {np.int64(965421): np.int64(9)}
+Full PIDs: [np.int64(9)]
+Curr PIDs: [np.int64(3915926)]
+  curr 3915926 <-> full 9: dist=0.050m, frames=17
+  MATCHED: curr 3915926 -> full 9 (dist=0.050m)
+PID mapping: {np.int64(3915926): np.int64(9)}
+Final mapping: {np.int64(3915926): np.int64(9)}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 11466756 -> full 10
+Final mapping: {11466756: 10}
+Full PIDs: [np.int64(10)]
+Curr PIDs: [np.int64(8895249)]
+  curr 8895249 <-> full 10: dist=0.032m, frames=8
+  MATCHED: curr 8895249 -> full 10 (dist=0.032m)
+PID mapping: {np.int64(8895249): np.int64(10)}
+Final mapping: {np.int64(8895249): np.int64(10)}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 7271067 -> full 11
+Final mapping: {7271067: 11}
+Full PIDs: [np.int64(11)]
+Curr PIDs: [np.int64(6706892)]
+  curr 6706892 <-> full 11: dist=0.020m, frames=11
+  MATCHED: curr 6706892 -> full 11 (dist=0.020m)
+PID mapping: {np.int64(6706892): np.int64(11)}
+Final mapping: {np.int64(6706892): np.int64(11)}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 5745488 -> full 12
+Final mapping: {5745488: 12}
+Full PIDs: [np.int64(12)]
+Curr PIDs: [np.int64(14771712)]
+  curr 14771712 <-> full 12: dist=0.048m, frames=85
+  MATCHED: curr 14771712 -> full 12 (dist=0.048m)
+PID mapping: {np.int64(14771712): np.int64(12)}
+Final mapping: {np.int64(14771712): np.int64(12)}
+Full PIDs: [np.int64(12)]
+Curr PIDs: [np.int64(1106689)]
+  curr 1106689 <-> full 12: dist=0.074m, frames=151
+  MATCHED: curr 1106689 -> full 12 (dist=0.074m)
+PID mapping: {np.int64(1106689): np.int64(12)}
+Final mapping: {np.int64(1106689): np.int64(12)}
+Full PIDs: [np.int64(12)]
+Curr PIDs: [np.int64(11892271)]
+  curr 11892271 <-> full 12: dist=0.065m, frames=154
+  MATCHED: curr 11892271 -> full 12 (dist=0.065m)
+PID mapping: {np.int64(11892271): np.int64(12)}
+Final mapping: {np.int64(11892271): np.int64(12)}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 3456584 -> full 13
+Final mapping: {3456584: 13}
+Full PIDs: [np.int64(13)]
+Curr PIDs: [np.int64(11839305)]
+PID mapping: {}
+  New person: curr 11839305 -> full 14
+Final mapping: {11839305: 14}
+Full PIDs: [np.int64(14)]
+Curr PIDs: [np.int64(5672165)]
+  curr 5672165 <-> full 14: dist=0.070m, frames=23
+  MATCHED: curr 5672165 -> full 14 (dist=0.070m)
+PID mapping: {np.int64(5672165): np.int64(14)}
+Final mapping: {np.int64(5672165): np.int64(14)}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 12662572 -> full 15
+Final mapping: {12662572: 15}
+Full PIDs: [np.int64(15)]
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: [np.int64(7793909)]
+PID mapping: {}
+  New person: curr 7793909 -> full 16
+Final mapping: {7793909: 16}
+Full PIDs: [np.int64(16)]
+Curr PIDs: [np.int64(14634607)]
+  curr 14634607 <-> full 16: dist=0.051m, frames=248
+  MATCHED: curr 14634607 -> full 16 (dist=0.051m)
+PID mapping: {np.int64(14634607): np.int64(16)}
+Final mapping: {np.int64(14634607): np.int64(16)}
+Full PIDs: [np.int64(16)]
+Curr PIDs: [np.int64(16020119)]
+  curr 16020119 <-> full 16: dist=0.059m, frames=250
+  MATCHED: curr 16020119 -> full 16 (dist=0.059m)
+PID mapping: {np.int64(16020119): np.int64(16)}
+Final mapping: {np.int64(16020119): np.int64(16)}
+Full PIDs: [np.int64(16)]
+Curr PIDs: [np.int64(5873968)]
+  curr 5873968 <-> full 16: dist=0.055m, frames=249
+  MATCHED: curr 5873968 -> full 16 (dist=0.055m)
+PID mapping: {np.int64(5873968): np.int64(16)}
+Final mapping: {np.int64(5873968): np.int64(16)}
+Full PIDs: [np.int64(16)]
+Curr PIDs: [np.int64(4905526)]
+  curr 4905526 <-> full 16: dist=0.099m, frames=34
+  MATCHED: curr 4905526 -> full 16 (dist=0.099m)
+PID mapping: {np.int64(4905526): np.int64(16)}
+Final mapping: {np.int64(4905526): np.int64(16)}
+Full PIDs: [np.int64(16)]
+Curr PIDs: [np.int64(826647)]
+PID mapping: {}
+  New person: curr 826647 -> full 17
+Final mapping: {826647: 17}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: [np.int64(4560345)]
+PID mapping: {}
+  New person: curr 4560345 -> full 18
+Final mapping: {4560345: 18}
+Full PIDs: []
+Curr PIDs: [np.int64(15304072)]
+PID mapping: {}
+  New person: curr 15304072 -> full 19
+Final mapping: {15304072: 19}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: [np.int64(6823665)]
+PID mapping: {}
+  New person: curr 6823665 -> full 20
+Final mapping: {6823665: 20}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 11452405 -> full 21
+Final mapping: {11452405: 21}
+Full PIDs: [np.int64(21)]
+Curr PIDs: [np.int64(12225344)]
+  curr 12225344 <-> full 21: dist=0.067m, frames=68
+  MATCHED: curr 12225344 -> full 21 (dist=0.067m)
+PID mapping: {np.int64(12225344): np.int64(21)}
+Final mapping: {np.int64(12225344): np.int64(21)}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 5012550 -> full 22
+Final mapping: {5012550: 22}
+Full PIDs: [np.int64(22)]
+Curr PIDs: [np.int64(2577735)]
+  curr 2577735 <-> full 22: dist=0.076m, frames=21
+  MATCHED: curr 2577735 -> full 22 (dist=0.076m)
+PID mapping: {np.int64(2577735): np.int64(22)}
+Final mapping: {np.int64(2577735): np.int64(22)}
+Full PIDs: [np.int64(22)]
+Curr PIDs: [np.int64(1922317)]
+  curr 1922317 <-> full 22: dist=0.056m, frames=93
+  MATCHED: curr 1922317 -> full 22 (dist=0.056m)
+PID mapping: {np.int64(1922317): np.int64(22)}
+Final mapping: {np.int64(1922317): np.int64(22)}
+Full PIDs: [np.int64(22)]
+Curr PIDs: [np.int64(10839637)]
+  curr 10839637 <-> full 22: dist=0.064m, frames=56
+  MATCHED: curr 10839637 -> full 22 (dist=0.064m)
+PID mapping: {np.int64(10839637): np.int64(22)}
+Final mapping: {np.int64(10839637): np.int64(22)}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 2853653 -> full 23
+Final mapping: {2853653: 23}
+Full PIDs: [np.int64(23)]
+Curr PIDs: [np.int64(14739372)]
+  curr 14739372 <-> full 23: dist=0.059m, frames=41
+  MATCHED: curr 14739372 -> full 23 (dist=0.059m)
+PID mapping: {np.int64(14739372): np.int64(23)}
+Final mapping: {np.int64(14739372): np.int64(23)}
+Full PIDs: [np.int64(23)]
+Curr PIDs: [np.int64(15739553)]
+  curr 15739553 <-> full 23: dist=0.034m, frames=28
+  MATCHED: curr 15739553 -> full 23 (dist=0.034m)
+PID mapping: {np.int64(15739553): np.int64(23)}
+Final mapping: {np.int64(15739553): np.int64(23)}
+Full PIDs: [np.int64(23)]
+Curr PIDs: [np.int64(12243906)]
+PID mapping: {}
+  New person: curr 12243906 -> full 24
+Final mapping: {12243906: 24}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 10068303 -> full 25
+Final mapping: {10068303: 25}
+Full PIDs: [np.int64(25)]
+Curr PIDs: [np.int64(14886344)]
+PID mapping: {}
+  New person: curr 14886344 -> full 26
+Final mapping: {14886344: 26}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 7008143 -> full 27
+Final mapping: {7008143: 27}
+Full PIDs: [np.int64(27)]
+Curr PIDs: [np.int64(7904021)]
+  curr 7904021 <-> full 27: dist=0.062m, frames=7
+  MATCHED: curr 7904021 -> full 27 (dist=0.062m)
+PID mapping: {np.int64(7904021): np.int64(27)}
+Final mapping: {np.int64(7904021): np.int64(27)}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 12560730 -> full 28
+Final mapping: {12560730: 28}
+Full PIDs: [np.int64(28)]
+Curr PIDs: [np.int64(8088048)]
+  curr 8088048 <-> full 28: dist=0.078m, frames=96
+  MATCHED: curr 8088048 -> full 28 (dist=0.078m)
+PID mapping: {np.int64(8088048): np.int64(28)}
+Final mapping: {np.int64(8088048): np.int64(28)}
+Full PIDs: [np.int64(28)]
+Curr PIDs: [np.int64(15511340)]
+  curr 15511340 <-> full 28: dist=0.095m, frames=121
+  MATCHED: curr 15511340 -> full 28 (dist=0.095m)
+PID mapping: {np.int64(15511340): np.int64(28)}
+Final mapping: {np.int64(15511340): np.int64(28)}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 10154623 -> full 29
+Final mapping: {10154623: 29}
+Full PIDs: [np.int64(29)]
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 13310056 -> full 30
+Final mapping: {13310056: 30}
+Full PIDs: [np.int64(30)]
+Curr PIDs: [np.int64(8943534)]
+  curr 8943534 <-> full 30: dist=0.047m, frames=10
+  MATCHED: curr 8943534 -> full 30 (dist=0.047m)
+PID mapping: {np.int64(8943534): np.int64(30)}
+Final mapping: {np.int64(8943534): np.int64(30)}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 1001153 -> full 31
+Final mapping: {1001153: 31}
+Full PIDs: [np.int64(31)]
+Curr PIDs: [np.int64(6439230)]
+  curr 6439230 <-> full 31: dist=0.045m, frames=26
+  MATCHED: curr 6439230 -> full 31 (dist=0.045m)
+PID mapping: {np.int64(6439230): np.int64(31)}
+Final mapping: {np.int64(6439230): np.int64(31)}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 2340151 -> full 32
+Final mapping: {2340151: 32}
+Full PIDs: [np.int64(32)]
+Curr PIDs: [np.int64(15215520)]
+  curr 15215520 <-> full 32: dist=0.054m, frames=17
+  MATCHED: curr 15215520 -> full 32 (dist=0.054m)
+PID mapping: {np.int64(15215520): np.int64(32)}
+Final mapping: {np.int64(15215520): np.int64(32)}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 3791440 -> full 33
+Final mapping: {3791440: 33}
+Full PIDs: [np.int64(33)]
+Curr PIDs: [np.int64(1710755)]
+  curr 1710755 <-> full 33: dist=0.042m, frames=33
+  MATCHED: curr 1710755 -> full 33 (dist=0.042m)
+PID mapping: {np.int64(1710755): np.int64(33)}
+Final mapping: {np.int64(1710755): np.int64(33)}
+Full PIDs: [np.int64(33)]
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 5338990 -> full 34
+Final mapping: {5338990: 34}
+Full PIDs: [np.int64(34)]
+Curr PIDs: [np.int64(11325510)]
+  curr 11325510 <-> full 34: dist=0.022m, frames=16
+  MATCHED: curr 11325510 -> full 34 (dist=0.022m)
+PID mapping: {np.int64(11325510): np.int64(34)}
+Final mapping: {np.int64(11325510): np.int64(34)}
+Full PIDs: [np.int64(34)]
+Curr PIDs: [np.int64(821161)]
+PID mapping: {}
+  New person: curr 821161 -> full 35
+Final mapping: {821161: 35}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 11529087 -> full 36
+Final mapping: {11529087: 36}
+Full PIDs: [np.int64(36)]
+Curr PIDs: [np.int64(3560839)]
+PID mapping: {}
+  New person: curr 3560839 -> full 37
+Final mapping: {3560839: 37}
+Full PIDs: [np.int64(37)]
+Curr PIDs: [np.int64(3927714)]
+  curr 3927714 <-> full 37: dist=0.045m, frames=70
+  MATCHED: curr 3927714 -> full 37 (dist=0.045m)
+PID mapping: {np.int64(3927714): np.int64(37)}
+Final mapping: {np.int64(3927714): np.int64(37)}
+Full PIDs: [np.int64(37)]
+Curr PIDs: [np.int64(10164559)]
+  curr 10164559 <-> full 37: dist=0.045m, frames=168
+  MATCHED: curr 10164559 -> full 37 (dist=0.045m)
+PID mapping: {np.int64(10164559): np.int64(37)}
+Final mapping: {np.int64(10164559): np.int64(37)}
+Full PIDs: [np.int64(37)]
+Curr PIDs: [np.int64(332458)]
+  curr 332458 <-> full 37: dist=0.040m, frames=5
+  MATCHED: curr 332458 -> full 37 (dist=0.040m)
+PID mapping: {np.int64(332458): np.int64(37)}
+Final mapping: {np.int64(332458): np.int64(37)}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 11073379 -> full 38
+Final mapping: {11073379: 38}
+Full PIDs: [np.int64(38)]
+Curr PIDs: [np.int64(6915115)]
+  curr 6915115 <-> full 38: dist=0.069m, frames=7
+  MATCHED: curr 6915115 -> full 38 (dist=0.069m)
+PID mapping: {np.int64(6915115): np.int64(38)}
+Final mapping: {np.int64(6915115): np.int64(38)}
+Full PIDs: [np.int64(38)]
+Curr PIDs: [np.int64(6625215)]
+  curr 6625215 <-> full 38: dist=0.081m, frames=13
+  MATCHED: curr 6625215 -> full 38 (dist=0.081m)
+PID mapping: {np.int64(6625215): np.int64(38)}
+Final mapping: {np.int64(6625215): np.int64(38)}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 4864825 -> full 39
+Final mapping: {4864825: 39}
+Full PIDs: [np.int64(39)]
+Curr PIDs: [np.int64(14154666)]
+  curr 14154666 <-> full 39: dist=0.038m, frames=7
+  MATCHED: curr 14154666 -> full 39 (dist=0.038m)
+PID mapping: {np.int64(14154666): np.int64(39)}
+Final mapping: {np.int64(14154666): np.int64(39)}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 10356082 -> full 40
+Final mapping: {10356082: 40}
+Full PIDs: [np.int64(40)]
+Curr PIDs: [np.int64(10684713)]
+  curr 10684713 <-> full 40: dist=0.063m, frames=9
+  MATCHED: curr 10684713 -> full 40 (dist=0.063m)
+PID mapping: {np.int64(10684713): np.int64(40)}
+Final mapping: {np.int64(10684713): np.int64(40)}
+Full PIDs: [np.int64(40)]
+Curr PIDs: [np.int64(16645332)]
+  curr 16645332 <-> full 40: dist=0.047m, frames=195
+  MATCHED: curr 16645332 -> full 40 (dist=0.047m)
+PID mapping: {np.int64(16645332): np.int64(40)}
+Final mapping: {np.int64(16645332): np.int64(40)}
+Full PIDs: [np.int64(40)]
+Curr PIDs: [np.int64(14914819)]
+  curr 14914819 <-> full 40: dist=0.046m, frames=250
+  MATCHED: curr 14914819 -> full 40 (dist=0.046m)
+PID mapping: {np.int64(14914819): np.int64(40)}
+Final mapping: {np.int64(14914819): np.int64(40)}
+Full PIDs: [np.int64(40)]
+Curr PIDs: [np.int64(5938552)]
+  curr 5938552 <-> full 40: dist=0.034m, frames=250
+  MATCHED: curr 5938552 -> full 40 (dist=0.034m)
+PID mapping: {np.int64(5938552): np.int64(40)}
+Final mapping: {np.int64(5938552): np.int64(40)}
+Full PIDs: [np.int64(40)]
+Curr PIDs: [np.int64(7073907)]
+  curr 7073907 <-> full 40: dist=0.034m, frames=250
+  MATCHED: curr 7073907 -> full 40 (dist=0.034m)
+PID mapping: {np.int64(7073907): np.int64(40)}
+Final mapping: {np.int64(7073907): np.int64(40)}
+Full PIDs: [np.int64(40)]
+Curr PIDs: [np.int64(6581459)]
+  curr 6581459 <-> full 40: dist=0.055m, frames=150
+  MATCHED: curr 6581459 -> full 40 (dist=0.055m)
+PID mapping: {np.int64(6581459): np.int64(40)}
+Final mapping: {np.int64(6581459): np.int64(40)}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 16422989 -> full 41
+Final mapping: {16422989: 41}
+Full PIDs: [np.int64(41)]
+Curr PIDs: [np.int64(14153789)]
+  curr 14153789 <-> full 41: dist=0.043m, frames=10
+  MATCHED: curr 14153789 -> full 41 (dist=0.043m)
+PID mapping: {np.int64(14153789): np.int64(41)}
+Final mapping: {np.int64(14153789): np.int64(41)}
+Full PIDs: [np.int64(41)]
+Curr PIDs: [np.int64(13512981)]
+  curr 13512981 <-> full 41: dist=0.054m, frames=73
+  MATCHED: curr 13512981 -> full 41 (dist=0.054m)
+PID mapping: {np.int64(13512981): np.int64(41)}
+Final mapping: {np.int64(13512981): np.int64(41)}
+Full PIDs: [np.int64(41)]
+Curr PIDs: [np.int64(5911258)]
+PID mapping: {}
+  New person: curr 5911258 -> full 42
+Final mapping: {5911258: 42}
+Full PIDs: [np.int64(42)]
+Curr PIDs: [np.int64(11092485)]
+PID mapping: {}
+  New person: curr 11092485 -> full 43
+Final mapping: {11092485: 43}
+Full PIDs: [np.int64(43)]
+Curr PIDs: [np.int64(16160636)]
+PID mapping: {}
+  New person: curr 16160636 -> full 44
+Final mapping: {16160636: 44}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+full world created
+
+Fused results saved to /Volumes/ilona_seagate/tennis_dataset/tram_results/results/01_23_2026_17_00_court2/01_23_2026_16_59_47_000_2_E_01_18_20_30_998/world4d_fused.pkl
+✓ Success: 01_23_2026_17_00_court2 / 01_23_2026_16_59_47_000_2_E_01_18_20_30_998
+------------------------------------------
+
+Processing [2/2]: 03_11_2026_16_30_court1 / 03_11_2026_17_28_19_000_1_W_03_17_47_33_075
+Processing 80 result files
+Loading: results_0_499.pkl
+Loading: results_250_749.pkl
+Loading: results_500_999.pkl
+Loading: results_750_1249.pkl
+Loading: results_1000_1499.pkl
+Loading: results_1250_1749.pkl
+Loading: results_1500_1999.pkl
+Loading: results_1750_2249.pkl
+Loading: results_2000_2499.pkl
+Loading: results_2250_2749.pkl
+Loading: results_2500_2999.pkl
+Loading: results_2750_3249.pkl
+Loading: results_3000_3499.pkl
+Loading: results_3250_3749.pkl
+Loading: results_3500_3999.pkl
+Loading: results_3750_4249.pkl
+Loading: results_4000_4499.pkl
+Loading: results_4250_4749.pkl
+Loading: results_4500_4999.pkl
+Loading: results_4750_5249.pkl
+Loading: results_5000_5499.pkl
+Loading: results_5250_5749.pkl
+Loading: results_5500_5999.pkl
+Loading: results_5750_6249.pkl
+Loading: results_6000_6499.pkl
+Loading: results_6250_6749.pkl
+Loading: results_6500_6999.pkl
+Loading: results_6750_7249.pkl
+Loading: results_7000_7499.pkl
+Loading: results_7250_7749.pkl
+Loading: results_7500_7999.pkl
+Loading: results_7750_8249.pkl
+Loading: results_8000_8499.pkl
+Loading: results_8250_8749.pkl
+Loading: results_8500_8999.pkl
+Loading: results_8750_9249.pkl
+Loading: results_9000_9499.pkl
+Loading: results_9250_9749.pkl
+Loading: results_9500_9999.pkl
+Loading: results_9750_10249.pkl
+Loading: results_10000_10499.pkl
+Loading: results_10250_10749.pkl
+Loading: results_10500_10999.pkl
+Loading: results_10750_11249.pkl
+Loading: results_11000_11499.pkl
+Loading: results_11250_11749.pkl
+Loading: results_11500_11999.pkl
+Loading: results_11750_12249.pkl
+Loading: results_12000_12499.pkl
+Loading: results_12250_12749.pkl
+Loading: results_12500_12999.pkl
+Loading: results_12750_13249.pkl
+Loading: results_13000_13499.pkl
+Loading: results_13250_13749.pkl
+Loading: results_13500_13999.pkl
+Loading: results_13750_14249.pkl
+Loading: results_14000_14499.pkl
+Loading: results_14250_14749.pkl
+Loading: results_14500_14999.pkl
+Loading: results_14750_15249.pkl
+Loading: results_15000_15499.pkl
+Loading: results_15250_15749.pkl
+Loading: results_15500_15999.pkl
+Loading: results_15750_16249.pkl
+Loading: results_16000_16499.pkl
+Loading: results_16250_16749.pkl
+Loading: results_16500_16999.pkl
+Loading: results_16750_17249.pkl
+Loading: results_17000_17499.pkl
+Loading: results_17250_17749.pkl
+Loading: results_17500_17999.pkl
+Loading: results_17750_18249.pkl
+Loading: results_18000_18499.pkl
+Loading: results_18250_18749.pkl
+Loading: results_18500_18999.pkl
+Loading: results_18750_19249.pkl
+Loading: results_19000_19499.pkl
+Loading: results_19250_19749.pkl
+Loading: results_19500_19999.pkl
+Loading: results_19750_20249.pkl
+Loading timestamps from /Volumes/ilona_seagate/tennis_dataset/full_dataset/03_11_2026_16_30_court1/03_11_2026_17_28_19_000_1_W_03_17_47_33_075_timestamps.npy
+Original video resolution: 1920x1080
+
+K_phmr scaled to original video resolution (scale_y=1.0000):
+[[1.92e+03 0.00e+00 9.60e+02]
+ [0.00e+00 1.92e+03 5.40e+02]
+ [0.00e+00 0.00e+00 1.00e+00]]
+K_calib (from court calibration):
+[[1.83639325e+03 0.00000000e+00 9.60000000e+02]
+ [0.00000000e+00 1.83639325e+03 5.40000000e+02]
+ [0.00000000e+00 0.00000000e+00 1.00000000e+00]]
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 3082754 -> full 211945
+Final mapping: {3082754: 211945}
+Full PIDs: [np.int64(211945)]
+Curr PIDs: [np.int64(14851603), np.int64(7183164)]
+  curr 14851603 <-> full 211945: dist=0.144m, frames=21
+  curr 7183164 <-> full 211945: dist=0.075m, frames=115
+  MATCHED: curr 7183164 -> full 211945 (dist=0.075m)
+PID mapping: {np.int64(7183164): np.int64(211945)}
+  New person: curr 14851603 -> full 211946
+Final mapping: {np.int64(7183164): np.int64(211945), 14851603: 211946}
+Full PIDs: [np.int64(211945)]
+Curr PIDs: [np.int64(7779161)]
+  curr 7779161 <-> full 211945: dist=0.008m, frames=227
+  MATCHED: curr 7779161 -> full 211945 (dist=0.008m)
+PID mapping: {np.int64(7779161): np.int64(211945)}
+Final mapping: {np.int64(7779161): np.int64(211945)}
+Full PIDs: [np.int64(211945)]
+Curr PIDs: [np.int64(9996304), np.int64(11970138)]
+  curr 9996304 <-> full 211945: dist=0.157m, frames=9
+  curr 11970138 <-> full 211945: dist=0.113m, frames=8
+  MATCHED: curr 11970138 -> full 211945 (dist=0.113m)
+PID mapping: {np.int64(11970138): np.int64(211945)}
+  New person: curr 9996304 -> full 211947
+Final mapping: {np.int64(11970138): np.int64(211945), 9996304: 211947}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 5087845 -> full 211948
+Final mapping: {5087845: 211948}
+Full PIDs: [np.int64(211948)]
+Curr PIDs: [np.int64(15731907)]
+  curr 15731907 <-> full 211948: dist=0.010m, frames=170
+  MATCHED: curr 15731907 -> full 211948 (dist=0.010m)
+PID mapping: {np.int64(15731907): np.int64(211948)}
+Final mapping: {np.int64(15731907): np.int64(211948)}
+Full PIDs: [np.int64(211948)]
+Curr PIDs: [np.int64(12839691)]
+  curr 12839691 <-> full 211948: dist=0.052m, frames=195
+  MATCHED: curr 12839691 -> full 211948 (dist=0.052m)
+PID mapping: {np.int64(12839691): np.int64(211948)}
+Final mapping: {np.int64(12839691): np.int64(211948)}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 2684807 -> full 211949
+Final mapping: {2684807: 211949}
+Full PIDs: [np.int64(211949)]
+Curr PIDs: [np.int64(14527311)]
+  curr 14527311 <-> full 211949: dist=0.117m, frames=35
+  MATCHED: curr 14527311 -> full 211949 (dist=0.117m)
+PID mapping: {np.int64(14527311): np.int64(211949)}
+Final mapping: {np.int64(14527311): np.int64(211949)}
+Full PIDs: [np.int64(211949)]
+Curr PIDs: [np.int64(12583215)]
+  curr 12583215 <-> full 211949: dist=0.021m, frames=73
+  MATCHED: curr 12583215 -> full 211949 (dist=0.021m)
+PID mapping: {np.int64(12583215): np.int64(211949)}
+  New person: curr 3735130 -> full 211950
+Final mapping: {np.int64(12583215): np.int64(211949), 3735130: 211950}
+Full PIDs: [np.int64(211949), np.int64(211950)]
+Curr PIDs: [np.int64(14809524), np.int64(14037216)]
+  curr 14809524 <-> full 211949: dist=0.059m, frames=230
+  curr 14809524 <-> full 211950: dist=0.453m, frames=25
+  curr 14037216 <-> full 211949: dist=0.797m, frames=25
+  curr 14037216 <-> full 211950: dist=0.126m, frames=45
+  MATCHED: curr 14809524 -> full 211949 (dist=0.059m)
+  MATCHED: curr 14037216 -> full 211950 (dist=0.126m)
+PID mapping: {np.int64(14809524): np.int64(211949), np.int64(14037216): np.int64(211950)}
+Final mapping: {np.int64(14809524): np.int64(211949), np.int64(14037216): np.int64(211950)}
+Full PIDs: [np.int64(211950)]
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+Final mapping: {}
+Full PIDs: []
+Curr PIDs: []
+PID mapping: {}
+  New person: curr 8175627 -> full 211951
+Final mapping: {8175627: 211951}
+Full PIDs: [np.int64(211951)]
+Curr PIDs: [np.int64(16148236)]
+  curr 16148236 <-> full 211951: dist=0.226m, frames=55
+  MATCHED: curr 16148236 -> full 211951 (dist=0.226m)
+PID mapping: {np.int64(16148236): np.int64(211951)}
+  New person: curr 16354561 -> full 211952
+  New person: curr 13534091 -> full 211953
+Final mapping: {np.int64(16148236): np.int64(211951), 16354561: 211952, 13534091: 211953}
+Full PIDs: [np.int64(211951), np.int64(211953), np.int64(211952)]
+Curr PIDs: [np.int64(13061169), np.int64(9925690)]
+  curr 13061169 <-> full 211951: dist=1.973m, frames=165
+  curr 13061169 <-> full 211953: dist=1.699m, frames=220
+  curr 13061169 <-> full 211952: dist=1.349m, frames=110
+  curr 9925690 <-> full 211951: dist=1.191m, frames=135
+  curr 9925690 <-> full 211953: dist=0.096m, frames=220
+  curr 9925690 <-> full 211952: dist=2.193m, frames=110
+  MATCHED: curr 9925690 -> full 211953 (dist=0.096m)
+  MATCHED: curr 13061169 -> full 211952 (dist=1.349m)
+PID mapping: {np.int64(9925690): np.int64(211953), np.int64(13061169): np.int64(211952)}
+Final mapping: {np.int64(9925690): np.int64(211953), np.int64(13061169): np.int64(211952)}
+Full PIDs: [np.int64(211952), np.int64(211953)]
+Curr PIDs: [np.int64(2587265), np.int64(14780347)]
+  curr 2587265 <-> full 211952: dist=5.333m, frames=250
+  curr 2587265 <-> full 211953: dist=5.133m, frames=250
+  curr 14780347 <-> full 211952: dist=5.796m, frames=250
+  curr 14780347 <-> full 211953: dist=0.050m, frames=250
+  MATCHED: curr 14780347 -> full 211953 (dist=0.050m)
+PID mapping: {np.int64(14780347): np.int64(211953)}
+  New person: curr 2587265 -> full 211954
+Final mapping: {np.int64(14780347): np.int64(211953), 2587265: 211954}
+Full PIDs: [np.int64(211953), np.int64(211954)]
+Curr PIDs: [np.int64(13760269), np.int64(13407268)]
+  curr 13760269 <-> full 211953: dist=7.208m, frames=12
+  curr 13760269 <-> full 211954: dist=0.042m, frames=250
+  curr 13407268 <-> full 211953: dist=0.199m, frames=8
+  curr 13407268 <-> full 211954: dist=7.241m, frames=12
+  MATCHED: curr 13760269 -> full 211954 (dist=0.042m)
+  MATCHED: curr 13407268 -> full 211953 (dist=0.199m)
+PID mapping: {np.int64(13760269): np.int64(211954), np.int64(13407268): np.int64(211953)}
+Final mapping: {np.int64(13760269): np.int64(211954), np.int64(13407268): np.int64(211953)}
+Full PIDs: [np.int64(211954)]
+Curr PIDs: [np.int64(10197363)]
+  curr 10197363 <-> full 211954: dist=0.065m, frames=206
+  MATCHED: curr 10197363 -> full 211954 (dist=0.065m)
+PID mapping: {np.int64(10197363): np.int64(211954)}
+  New person: curr 16349488 -> full 211955
+Final mapping: {np.int64(10197363): np.int64(211954), 16349488: 211955}
+Full PIDs: [np.int64(211954), np.int64(211955)]
+Curr PIDs: [np.int64(6005615), np.int64(8070457)]
+  curr 6005615 <-> full 211954: dist=0.080m, frames=250
+  curr 6005615 <-> full 211955: dist=4.273m, frames=208
+  curr 8070457 <-> full 211954: dist=4.300m, frames=209
+  curr 8070457 <-> full 211955: dist=0.056m, frames=208
+  MATCHED: curr 8070457 -> full 211955 (dist=0.056m)
+  MATCHED: curr 6005615 -> full 211954 (dist=0.080m)
+PID mapping: {np.int64(8070457): np.int64(211955), np.int64(6005615): np.int64(211954)}
+Final mapping: {np.int64(8070457): np.int64(211955), np.int64(6005615): np.int64(211954)}
+Full PIDs: [np.int64(211954), np.int64(211955)]
+Curr PIDs: [np.int64(4705029), np.int64(8612325)]
+  curr 4705029 <-> full 211954: dist=0.054m, frames=250
+  curr 4705029 <-> full 211955: dist=4.978m, frames=250
+  curr 8612325 <-> full 211954: dist=4.971m, frames=250
+  curr 8612325 <-> full 211955: dist=0.063m, frames=250
+  MATCHED: curr 4705029 -> full 211954 (dist=0.054m)
+  MATCHED: curr 8612325 -> full 211955 (dist=0.063m)
+PID mapping: {np.int64(4705029): np.int64(211954), np.int64(8612325): np.int64(211955)}
+Final mapping: {np.int64(4705029): np.int64(211954), np.int64(8612325): np.int64(211955)}
+Full PIDs: [np.int64(211954), np.int64(211955)]
+Curr PIDs: [np.int64(1889629), np.int64(6054408)]
+  curr 1889629 <-> full 211954: dist=5.179m, frames=250
+  curr 1889629 <-> full 211955: dist=0.082m, frames=250
+  curr 6054408 <-> full 211954: dist=0.069m, frames=250
+  curr 6054408 <-> full 211955: dist=5.191m, frames=250
+  MATCHED: curr 6054408 -> full 211954 (dist=0.069m)
+  MATCHED: curr 1889629 -> full 211955 (dist=0.082m)
+PID mapping: {np.int64(6054408): np.int64(211954), np.int64(1889629): np.int64(211955)}
+Final mapping: {np.int64(6054408): np.int64(211954), np.int64(1889629): np.int64(211955)}
+Full PIDs: [np.int64(211954), np.int64(211955)]
+Curr PIDs: [np.int64(12788169), np.int64(10918881)]
+  curr 12788169 <-> full 211954: dist=0.050m, frames=250
+  curr 12788169 <-> full 211955: dist=5.599m, frames=238
+  curr 10918881 <-> full 211954: dist=5.577m, frames=236
+  curr 10918881 <-> full 211955: dist=0.081m, frames=236
+  MATCHED: curr 12788169 -> full 211954 (dist=0.050m)
+  MATCHED: curr 10918881 -> full 211955 (dist=0.081m)
+PID mapping: {np.int64(12788169): np.int64(211954), np.int64(10918881): np.int64(211955)}
+Final mapping: {np.int64(12788169): np.int64(211954), np.int64(10918881): np.int64(211955)}
+Full PIDs: [np.int64(211954), np.int64(211955)]
+Curr PIDs: [np.int64(2368878), np.int64(10008473)]
+  curr 2368878 <-> full 211954: dist=0.074m, frames=32
+  curr 2368878 <-> full 211955: dist=6.358m, frames=34
+  curr 10008473 <-> full 211954: dist=6.293m, frames=37
+  curr 10008473 <-> full 211955: dist=0.104m, frames=249
+  MATCHED: curr 2368878 -> full 211954 (dist=0.074m)
+  MATCHED: curr 10008473 -> full 211955 (dist=0.104m)
+PID mapping: {np.int64(2368878): np.int64(211954), np.int64(10008473): np.int64(211955)}
+Final mapping: {np.int64(2368878): np.int64(211954), np.int64(10008473): np.int64(211955)}
+Full PIDs: [np.int64(211955), np.int64(211954)]
+Curr PIDs: [np.int64(10921254), np.int64(8569084)]
+  curr 10921254 <-> full 211955: dist=0.119m, frames=94
+  curr 10921254 <-> full 211954: dist=6.174m, frames=48
+  curr 8569084 <-> full 211955: dist=6.146m, frames=52
+  curr 8569084 <-> full 211954: dist=0.118m, frames=183
+  MATCHED: curr 8569084 -> full 211954 (dist=0.118m)
+  MATCHED: curr 10921254 -> full 211955 (dist=0.119m)
+PID mapping: {np.int64(8569084): np.int64(211954), np.int64(10921254): np.int64(211955)}
+Final mapping: {np.int64(8569084): np.int64(211954), np.int64(10921254): np.int64(211955)}
+Full PIDs: [np.int64(211954), np.int64(211955)]
+Curr PIDs: [np.int64(1730266), np.int64(8061936)]
+  curr 1730266 <-> full 211954: dist=0.059m, frames=248
+  curr 1730266 <-> full 211955: dist=7.455m, frames=248
+  curr 8061936 <-> full 211954: dist=7.467m, frames=248
+  curr 8061936 <-> full 211955: dist=0.097m, frames=250
+  MATCHED: curr 1730266 -> full 211954 (dist=0.059m)
+  MATCHED: curr 8061936 -> full 211955 (dist=0.097m)
+PID mapping: {np.int64(1730266): np.int64(211954), np.int64(8061936): np.int64(211955)}
+Final mapping: {np.int64(1730266): np.int64(211954), np.int64(8061936): np.int64(211955)}
+Full PIDs: [np.int64(211954), np.int64(211955)]
+Curr PIDs: [np.int64(786986), np.int64(3955094)]
+  curr 786986 <-> full 211954: dist=0.057m, frames=250
+  curr 786986 <-> full 211955: dist=9.414m, frames=250
+  curr 3955094 <-> full 211954: dist=9.408m, frames=250
+  curr 3955094 <-> full 211955: dist=0.024m, frames=250
+  MATCHED: curr 3955094 -> full 211955 (dist=0.024m)
+  MATCHED: curr 786986 -> full 211954 (dist=0.057m)
+PID mapping: {np.int64(3955094): np.int64(211955), np.int64(786986): np.int64(211954)}
+Final mapping: {np.int64(3955094): np.int64(211955), np.int64(786986): np.int64(211954)}
+Full PIDs: [np.int64(211954), np.int64(211955)]
+Curr PIDs: [np.int64(14262294), np.int64(5967188)]
+  curr 14262294 <-> full 211954: dist=0.077m, frames=250
+  curr 14262294 <-> full 211955: dist=11.343m, frames=250
+  curr 5967188 <-> full 211954: dist=11.337m, frames=250
+  curr 5967188 <-> full 211955: dist=0.039m, frames=250
+  MATCHED: curr 5967188 -> full 211955 (dist=0.039m)
+  MATCHED: curr 14262294 -> full 211954 (dist=0.077m)
+PID mapping: {np.int64(5967188): np.int64(211955), np.int64(14262294): np.int64(211954)}
+Final mapping: {np.int64(5967188): np.int64(211955), np.int64(14262294): np.int64(211954)}
+Full PIDs: [np.int64(211954), np.int64(211955)]
+Curr PIDs: [np.int64(13525916), np.int64(11578942)]
+  curr 13525916 <-> full 211954: dist=0.056m, frames=250
+  curr 13525916 <-> full 211955: dist=11.148m, frames=110
+  curr 11578942 <-> full 211954: dist=11.430m, frames=102
+  curr 11578942 <-> full 211955: dist=0.405m, frames=102
+  MATCHED: curr 13525916 -> full 211954 (dist=0.056m)
+  MATCHED: curr 11578942 -> full 211955 (dist=0.405m)
+PID mapping: {np.int64(13525916): np.int64(211954), np.int64(11578942): np.int64(211955)}
+  New person: curr 4593233 -> full 211956
+Final mapping: {np.int64(13525916): np.int64(211954), np.int64(11578942): np.int64(211955), 4593233: 211956}
+Full PIDs: [np.int64(211954), np.int64(211956)]
+Curr PIDs: [np.int64(2413208), np.int64(8517577)]
+  curr 2413208 <-> full 211954: dist=0.074m, frames=250
+  curr 2413208 <-> full 211956: dist=10.119m, frames=215
+  curr 8517577 <-> full 211954: dist=10.122m, frames=215
+  curr 8517577 <-> full 211956: dist=0.036m, frames=215
+  MATCHED: curr 8517577 -> full 211956 (dist=0.036m)
+  MATCHED: curr 2413208 -> full 211954 (dist=0.074m)
+PID mapping: {np.int64(8517577): np.int64(211956), np.int64(2413208): np.int64(211954)}
+Final mapping: {np.int64(8517577): np.int64(211956), np.int64(2413208): np.int64(211954)}
+full world created
+
+Fused results saved to /Volumes/ilona_seagate/tennis_dataset/tram_results/results/03_11_2026_16_30_court1/03_11_2026_17_28_19_000_1_W_03_17_47_33_075/world4d_fused.pkl
+✓ Success: 03_11_2026_16_30_court1 / 03_11_2026_17_28_19_000_1_W_03_17_47_33_075
+------------------------------------------
+
+==========================================
+Processing complete!
+  Total:     2
+  Skipped:   0
+  Processed: 2
+  Failed:    0
